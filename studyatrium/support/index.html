@@ -54,29 +54,35 @@
   <h2 id="faq">Häufige Fragen</h2>
 
   <h3 id="braucht-server">Was brauche ich, um die App zu nutzen?</h3>
-  <p>Einen eigenen StudyAtrium-Server (oder einen, den jemand für Sie betreibt und zu dem Sie Zugang haben). Es gibt keinen zentralen StudyAtrium-Dienst und kein Konto beim Herausgeber. Beim ersten Start geben Sie die Adresse Ihres Servers ein und melden sich dort an; die App verbindet sich nur mit diesem Server (und mit Apple für Mitteilungen). Ohne Server lässt sich die App nicht nutzen. Die <a href="https://github.com/lukislp/studylife#deployment">Einrichtungsanleitung</a> erklärt, wie Sie einen aufsetzen.</p>
+  <p>Einen eigenen StudyAtrium-Server (oder einen, den jemand für Sie betreibt und zu dem Sie Zugang haben). Es gibt keinen zentralen StudyAtrium-Dienst und kein Konto beim Herausgeber. Beim ersten Start geben Sie die Adresse Ihres Servers ein und melden sich dort an; die App verbindet sich nur mit diesem Server (und für Mitteilungen mit Apple und, auf iPhone und iPad, mit dem Push-Relay des Herausgebers; siehe <a href="#push">unten</a>). Ohne Server lässt sich die App nicht nutzen. Die <a href="https://github.com/lukislp/studylife#deployment">Einrichtungsanleitung</a> erklärt, wie Sie einen aufsetzen.</p>
 
   <h3 id="demo">Kann ich es ohne eigenen Server ausprobieren?</h3>
   <p>Ja: Geben Sie <code>studylife-demo.lktec.org</code> als Serveradresse ein. Das ist eine öffentliche Demo mit Beispieldaten, die nur lesen lässt; Änderungen, Registrierung und Kontolöschung sind dort abgeschaltet. Einzelheiten stehen in <a href="/studyatrium/#demo">Abschnitt 6 der Datenschutzerklärung</a>.</p>
 
   <h3 id="daten">Wo liegen meine Daten, und wer kann sie sehen?</h3>
-  <p>Auf Ihrem Server und, als Zwischenspeicher, auf Ihrem Gerät. Verantwortlich dafür ist der Betreiber des Servers; der Herausgeber der App erhält nichts davon. Siehe die <a href="/studyatrium/">Datenschutzerklärung</a>.</p>
+  <p>Auf Ihrem Server und, als Zwischenspeicher, auf Ihrem Gerät. Verantwortlich dafür ist der Betreiber des Servers; der Herausgeber der App erhält nichts davon. Mitteilungen an iPhone und iPad laufen mit verschlüsseltem Text über das Push-Relay des Herausgebers, das nichts speichert (siehe die nächste Frage). Siehe die <a href="/studyatrium/">Datenschutzerklärung</a>.</p>
 
   <h3 id="push">Bekomme ich mit einem selbst betriebenen Server Push-Mitteilungen?</h3>
-  <p>Nicht von Ihrem Server. Apple nimmt Push-Nachrichten für diese App nur an, wenn sie mit einem Schlüssel signiert sind, den der Entwickler von StudyAtrium besitzt, und dieser Schlüssel ist nur auf Servern eingerichtet, die der Entwickler selbst betreibt, nicht auf Servern, die andere betreiben. Ein Server, den Sie selbst betreiben, kann deshalb keine Push-Mitteilungen und keine Fern-Aktualisierungen der Live-Aktivität an die App-Store-Version der App senden. Das ist eine Grenze von Apples Push-System, keine Einstellung, die Sie übersehen haben.</p>
-  <p>Das bekommen Sie mit einem selbst betriebenen Server:</p>
+  <p>Ja, auf iPhone und iPad, über das Push-Relay von StudyAtrium. Apple nimmt Push-Nachrichten für diese App nur mit einem Schlüssel an, den der Herausgeber von StudyAtrium besitzt. Der Herausgeber betreibt deshalb ein Push-Relay als eigenen Dienst für die App: Es hält diesen Schlüssel und gibt die Mitteilungen Ihres Servers an Apple weiter. Das Relay ist auf jedem aktuellen StudyAtrium-Server standardmäßig eingeschaltet.</p>
+  <ul>
+    <li>Titel und Text einer Mitteilung sind zwischen Ihrem Server und Ihrem Gerät Ende-zu-Ende-verschlüsselt. Relay, Cloudflare (vor dem Relay), Amazon Web Services (wo es läuft) und Apple können sie nicht lesen.</li>
+    <li>Sie sehen aber Metadaten, zum Beispiel wann eine Mitteilung gesendet wird, ihre Art, Dringlichkeit und Größe, eine Schlüsselkennung, die für Ihr Gerät und Ihren Server gleich bleibt, und eine Kennung Ihres Servers; Cloudflare sieht außerdem die IP-Adresse Ihres Servers und, bei der Anmeldung Ihres Geräts, dessen IP-Adresse. Aktualisierungen der Live-Aktivität des Lern-Timers enthalten nur Zahlen und Ja/Nein-Werte (Zeiten, Runden, Pause) und sind nicht verschlüsselt.</li>
+    <li>Die Software des Relays speichert nichts über Ihr Gerät oder Ihre Mitteilungen. Zum Schutz des Relays vor Missbrauch zeichnet Cloudflare Anfragen, die seine Regel zur Begrenzung der Anfragen zählt oder blockiert, mit IP-Adresse, Pfad und Browser-Kennung bis zu 31 Tage auf.</li>
+  </ul>
+  <p>Einzelheiten, auch wer verantwortlich ist und wie Sie die Verarbeitung beenden, stehen in <a href="/studyatrium/#push-relay">Abschnitt 3.4a der Datenschutzerklärung</a>.</p>
+  <p>Hat der Betreiber Ihres Servers das Relay ausgeschaltet oder betreibt er eine ältere Version ohne Relay, kann Ihr Server keine Mitteilungen an die App-Store-Version der App senden. Sie bekommen dann weiterhin:</p>
   <ul>
     <li>Erinnerungen, die die App selbst auf Ihrem Gerät plant (zum Beispiel für geplante Lerneinheiten), auch ohne Verbindung zum Server, sofern Sie Mitteilungen erlaubt haben.</li>
-    <li>Live-Aktivitäten, Widgets, Kurzbefehle und die Apple-Watch-App, die den Stand beim letzten Kontakt der App mit Ihrem Server zeigen. Die Live-Aktivität des Lern-Timers aktualisiert sich, solange die App offen ist oder im Hintergrund läuft, aber nicht per Fern-Push bei geschlossener App.</li>
-    <li>Browser-Mitteilungen, wenn Sie die Weboberfläche Ihres Servers im Browser nutzen: Sie laufen über den Push-Dienst Ihres Browsers und hängen nicht vom Schlüssel für die App bei Apple ab.</li>
+    <li>Live-Aktivitäten, Widgets, Kurzbefehle und die Apple-Watch-App, die den Stand beim letzten Kontakt der App mit Ihrem Server zeigen. Die Live-Aktivität des Lern-Timers aktualisiert sich dann, solange die App offen ist oder im Hintergrund läuft, aber nicht per Fern-Push bei geschlossener App.</li>
+    <li>Browser-Mitteilungen, wenn Sie die Weboberfläche Ihres Servers im Browser nutzen: Sie laufen über den Push-Dienst Ihres Browsers und brauchen das Relay nicht.</li>
   </ul>
-  <p>Berichte, Hinweise und andere Nachrichten, die Ihr Server als Push-Mitteilung senden würde, sehen Sie in der App, wenn Sie sie öffnen, nicht als Push-Nachricht auf dem Sperrbildschirm.</p>
+  <p>Die Apps für Mac, Android und Windows nutzen das Relay nicht.</p>
 
   <h3 id="version">Welche Serverversion brauche ich?</h3>
   <p>Halten Sie Ihren Server aktuell. Eine neuere App kann Funktionen nutzen, die ein alter Server noch nicht bietet. Die Versionshinweise auf <a href="https://github.com/lukislp/studylife/releases">GitHub</a> nennen die Änderungen.</p>
 
   <h3 id="abmelden">Was passiert mit meinen Daten auf dem Gerät, wenn ich mich abmelde oder mein Konto lösche?</h3>
-  <p>Die App entfernt ihre lokalen Kopien: Zwischenspeicher, Daten für Widgets und Apple Watch, Spotlight-Einträge, exportierte Dateien, noch nicht gesendete geteilte Texte und zugestellte Mitteilungen. Abschnitt 3.3 der <a href="/studyatrium/#geraet">Datenschutzerklärung</a> listet auf, was entfernt wird. Das Konto selbst löschen Sie in der App unter „Einrichtung“ (<a href="/studyatrium/#konto-loeschen">Abschnitt 5.1</a>).</p>
+  <p>Die App entfernt ihre lokalen Kopien: Zwischenspeicher, Daten für Widgets und Apple Watch, Spotlight-Einträge, exportierte Dateien, noch nicht gesendete geteilte Texte, zugestellte Mitteilungen und, auf iPhone und iPad, den Schlüssel zum Entschlüsseln von Mitteilungen und das Ticket des Push-Relays (Ihr Server wird gebeten, seine Kopien zu löschen). Abschnitt 3.3 der <a href="/studyatrium/#geraet">Datenschutzerklärung</a> listet auf, was entfernt wird. Das Konto selbst löschen Sie in der App unter „Einrichtung“ (<a href="/studyatrium/#konto-loeschen">Abschnitt 5.1</a>).</p>
 </main>
 <footer class="site-footer">
   <ul>
