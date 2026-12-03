@@ -24,7 +24,7 @@
 </header>
 <main id="inhalt">
   <h1>Barrierefreiheitserklärung für StudyAtrium</h1>
-  <p class="meta">Version 1.0 · Stand: 3. Dezember 2026</p>
+  <p class="meta">Version 1.1 · Stand: 3. Dezember 2026</p>
 
   <div class="card note">
     <p><strong>Kurz gesagt.</strong> StudyAtrium ist teilweise konform mit WCAG 2.2 Stufe AA. Dunkles Erscheinungsbild und reduzierte Bewegung werden unterstützt. Kontrast, größerer Text, VoiceOver und Sprachsteuerung werden nur teilweise unterstützt; die bekannten Lücken stehen in <a href="#einschraenkungen">Abschnitt 5</a>. Diese Erklärung wird freiwillig veröffentlicht.</p>
@@ -82,8 +82,9 @@
   </div>
   <ul>
     <li><strong>Untertitel und Audiodeskription: nicht zutreffend.</strong> Die App enthält weder Video noch gesprochene Audioinhalte. Das Vorlesen verwendet Ihren eigenen Notiztext, der bereits auf dem Bildschirm steht.</li>
-    <li><strong>Android:</strong> Die Angaben beschreiben die Weboberfläche in der Android-App. Die Android-App wurde noch nicht mit TalkBack getestet.</li>
-    <li><strong>Apple Watch:</strong> VoiceOver und größerer Text beziehen sich auf die Apple-Watch-App, ihre Widgets und Komplikationen.</li>
+    <li><strong>Android:</strong> Die Angaben beschreiben die Weboberfläche in der Android-App. Das Android-Widget ist ein einzelnes Bedienelement mit einer gesprochenen Beschreibung und größerer Schrift, sein Nebentext hat ausreichenden Kontrast, und die App folgt Änderungen der System-Schriftgröße. Die Android-App wurde noch nicht mit TalkBack getestet.</li>
+    <li><strong>Apple Watch, Widgets und Live Activity:</strong> Die Apple-Watch-App, ihre Komplikationen, die Widgets für Home- und Sperrbildschirm und die Live Activity benennen ihre Bedienelemente, lesen Zeilen und Fortschritt als ein Element vor, sprechen Dauern als Wörter, lesen dekorative Symbole nicht vor, skalieren ihren Text mit der Systemtextgröße, nutzen gedämpften Text mit ausreichendem Kontrast und sagen einen Phasenwechsel des Timers für VoiceOver an. Die Einträge in der Tabelle bleiben „Teilweise“, weil die Weboberfläche, die den größten Teil der App ausmacht, die Kriterien noch nicht erfüllt.</li>
+    <li><strong>Teilen-Erweiterung auf iOS:</strong> Ist ihr Eingang voll, sagt sie es Ihnen, statt eine falsche Bestätigung zu zeigen.</li>
   </ul>
 
   <h2 id="nutzung">4. So nutzen Sie die Funktionen</h2>
@@ -104,9 +105,7 @@
     <li><strong>Diagramme und Heatmaps.</strong> Diagramme haben keine Textalternative; ihre Werte stehen nur als Hinweistext beim Darüberfahren bereit. Die Heatmaps bestehen aus mehreren hundert einzelnen Tastaturstopps und sind für Screenreader-Nutzer nicht brauchbar. Manche Informationen in Diagrammen und Heatmaps werden nur durch Farbe vermittelt, und einige Bedienflächen sind kleiner als 24 mal 24 Pixel.</li>
     <li><strong>Textgröße.</strong> Die Textgröße der Weboberfläche ist fest, und die App folgt nicht der Einstellung „Größerer Text“ von iOS oder iPadOS. Einige Leisten haben eine feste Höhe, und bei Vergrößerung wird manchmal Text abgeschnitten.</li>
     <li><strong>App-Hülle auf iPhone und iPad.</strong> Auf einem iPad mit externer Tastatur können die Pfeiltasten links und rechts im Kalender VoiceOver und die vollständige Tastaturnavigation stören. Die Fehlermeldung, die erscheint, wenn die App nicht starten kann, lässt sich nicht per Tastatur schließen. Die Beschriftung des Serveradress-Felds auf dem Startbildschirm stimmt nicht mit dem sichtbaren Text überein, was die Sprachsteuerung betrifft. Im hellen Erscheinungsbild zeigt die App beim Start kurz einen dunklen Blitz.</li>
-    <li><strong>Widgets, Live Activity und Apple Watch.</strong> Einige Symbole und Emojis werden mit ihren Namen vorgelesen. Einige Schaltflächen nur mit Symbol haben keinen stabilen Namen für Hilfstechnologien. Manche Texte sind zu klein oder skalieren nicht mit der Systemtextgröße, manche Nebentexte haben geringen Kontrast, und ein Phasenwechsel im Timer der Watch wird nur per Haptik signalisiert.</li>
-    <li><strong>Android-Widget und Teilen-Erweiterung.</strong> Das Android-Widget hat mehrere identische Bedienflächen, kürzt große Schrift ab und liest Symbole vor. Die Teilen-Erweiterung meldet nicht, wenn ihr Eingang voll ist und der Text nicht gespeichert werden konnte. Die Android-App behandelt Änderungen der System-Schriftgröße noch nicht ausdrücklich.</li>
-    <li><strong>Kontrast.</strong> Die Farben von Text, Schaltflächen, Links und Fokusanzeigen wurden überarbeitet, damit sie im hellen und im dunklen Erscheinungsbild die Kontrastanforderungen erfüllen. Das ist nicht für jeden Bildschirm geprüft, der ein Konto erfordert, und die oben genannten Einschränkungen (nur Farbe, gedämpfter Text in Widgets) bleiben bestehen.</li>
+    <li><strong>Kontrast.</strong> Die Farben von Text, Schaltflächen, Links und Fokusanzeigen wurden überarbeitet, damit sie im hellen und im dunklen Erscheinungsbild die Kontrastanforderungen erfüllen. Das ist nicht für jeden Bildschirm geprüft, der ein Konto erfordert, und die oben genannten Einschränkungen (zum Beispiel nur Farbe) bleiben bestehen.</li>
   </ul>
 
   <h2 id="sprachen">6. Sprachen</h2>

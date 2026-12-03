@@ -24,7 +24,7 @@
 </header>
 <main id="content">
   <h1>Accessibility statement for StudyAtrium</h1>
-  <p class="meta">Version 1.0 · Last updated: 3 December 2026</p>
+  <p class="meta">Version 1.1 · Last updated: 3 December 2026</p>
 
   <div class="card note">
     <p><strong>In short.</strong> StudyAtrium is partially conformant with WCAG 2.2 level AA. Dark mode and reduced motion are supported. Contrast, larger text, VoiceOver and Voice Control are only partly supported, and the known gaps are listed in <a href="#limitations">section 5</a>. This statement is published voluntarily.</p>
@@ -82,8 +82,9 @@
   </div>
   <ul>
     <li><strong>Captions and Audio Descriptions: not applicable.</strong> The app contains no video and no spoken-audio content. Read-aloud uses your own note text, which is already visible on screen.</li>
-    <li><strong>Android:</strong> the entries describe the web interface inside the Android app. The Android app has not yet been tested with TalkBack.</li>
-    <li><strong>Apple Watch:</strong> VoiceOver and Larger Text refer to the Apple Watch app, its widgets and complications.</li>
+    <li><strong>Android:</strong> the entries describe the web interface inside the Android app. The home-screen widget is a single control with one spoken description and larger text, its secondary text has sufficient contrast, and the app follows changes of the system font size. The Android app has not yet been tested with TalkBack.</li>
+    <li><strong>Apple Watch, widgets and Live Activity:</strong> the Apple Watch app, its complications, the home and lock screen widgets and the Live Activity name their controls, read rows and progress as one item, speak durations as words, do not read decorative symbols aloud, scale their text with the system text size, use muted text with sufficient contrast and announce a timer phase change to VoiceOver. The entries in the table stay "Partial" because the web interface, which is most of the app, does not yet meet the criteria.</li>
+    <li><strong>iOS share extension:</strong> when its inbox is full, it tells you instead of showing a false confirmation.</li>
   </ul>
 
   <h2 id="use">4. How to use the features</h2>
@@ -104,9 +105,7 @@
     <li><strong>Charts and heatmaps.</strong> Charts have no text alternative; their values are only available as hover text. The heatmaps consist of several hundred separate keyboard stops and are not usable by screen reader users. Some chart and heatmap information is conveyed by colour only, and some targets are smaller than 24 by 24 pixels.</li>
     <li><strong>Text size.</strong> The text size of the web interface is fixed and the app does not follow the Larger Text setting of iOS or iPadOS. Some bars have a fixed height, and some text is clipped when enlarged.</li>
     <li><strong>App shell on iPhone and iPad.</strong> On an iPad with a hardware keyboard, the left and right arrow keys in the calendar may interfere with VoiceOver and Full Keyboard Access. The error message shown when the app cannot start cannot be dismissed with a keyboard. The label of the server address field on the first-start screen does not match its visible text, which affects Voice Control. In light mode the app shows a dark flash on start.</li>
-    <li><strong>Widgets, Live Activity and Apple Watch.</strong> Some symbols and emoji are read aloud by their names. Some icon-only buttons have no stable name for assistive technologies. Some text is too small or does not scale with the system text size, some secondary text has low contrast, and a phase change in the watch timer is signalled by a haptic only.</li>
-    <li><strong>Android widget and share extension.</strong> The Android widget has several identical touch targets, truncates large text and reads symbols aloud. The share extension does not tell you when its inbox is full and the text could not be saved. The Android app does not yet handle changes of the system font size explicitly.</li>
-    <li><strong>Contrast.</strong> The colours of text, buttons, links and focus indicators have been revised to meet the contrast requirements in light and dark mode. This has not been verified for every screen that requires an account, and the limitations above (colour only, muted text in widgets) remain.</li>
+    <li><strong>Contrast.</strong> The colours of text, buttons, links and focus indicators have been revised to meet the contrast requirements in light and dark mode. This has not been verified for every screen that requires an account, and the limitations above (for example colour only) remain.</li>
   </ul>
 
   <h2 id="languages">6. Languages</h2>
