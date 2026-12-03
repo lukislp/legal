@@ -24,7 +24,7 @@
 </header>
 <main id="inhalt">
   <h1>Barrierefreiheitserklärung für StudyAtrium</h1>
-  <p class="meta">Version 1.5 · Stand: 3. Dezember 2026</p>
+  <p class="meta">Version 1.6 · Stand: 3. Dezember 2026</p>
 
   <div class="card note">
     <p><strong>Kurz gesagt.</strong> StudyAtrium ist teilweise konform mit WCAG 2.2 Stufe AA. Dunkles Erscheinungsbild und reduzierte Bewegung werden unterstützt. Kontrast, größerer Text, VoiceOver und Sprachsteuerung werden nur teilweise unterstützt; die bekannten Lücken stehen in <a href="#einschraenkungen">Abschnitt 5</a>. Diese Erklärung wird freiwillig veröffentlicht.</p>
@@ -91,12 +91,13 @@
   <ul>
     <li><strong>Dunkles Erscheinungsbild.</strong> Die Oberfläche folgt dem Erscheinungsbild Ihres Geräts oder Browsers. Sie können es auch unter Einrichtung, Erscheinungsbild wählen.</li>
     <li><strong>Bewegung reduzieren.</strong> Die App folgt der Systemeinstellung (auf Apple-Geräten „Bewegung reduzieren“). Ist sie eingeschaltet, sind Animationen und Übergänge abgeschaltet.</li>
-    <li><strong>Textgröße.</strong> Die Weboberfläche lässt sich durch Zoomen vergrößern (Zoomen per Fingergeste ist erlaubt, ebenso der Browser-Zoom). Die App folgt noch nicht der Systemeinstellung für die Textgröße und hat noch keine eigene Einstellung dafür; siehe <a href="#einschraenkungen">Abschnitt 5</a>.</li>
+    <li><strong>Textgröße.</strong> Die Weboberfläche folgt der Schriftgröße Ihres Browsers. Unter Einrichtung, Erscheinungsbild können Sie die Textgröße zusätzlich selbst wählen (System oder S bis XXL, bis zur doppelten Größe); die Wahl gilt für das jeweilige Gerät. Leisten wachsen mit, und längere Texte laufen über zwei Zeilen, statt abgeschnitten zu werden. Zoomen per Fingergeste und Browser-Zoom bleiben möglich. Die App für iPhone und iPad folgt der Systemeinstellung „Größerer Text“ noch nicht; siehe <a href="#einschraenkungen">Abschnitt 5</a>.</li>
     <li><strong>Tastatur.</strong> Kalendereinheiten, Notizen, Kurse und die übrigen wichtigen Bedienelemente der Weboberfläche lassen sich mit der Tastatur erreichen und bedienen (Tab, Eingabe, Leertaste); einige Details fehlen noch, siehe Abschnitt 5. Strg+K (Cmd+K auf dem Mac) öffnet die Suche. Im Kalender wechseln die Pfeiltasten links und rechts die Woche, und die Taste T springt zu heute; T wirkt nur, solange der Fokus im Kalender liegt. Dialoge halten den Fokus in sich, Escape schließt sie, und der Fokus kehrt dorthin zurück, wo Sie herkamen.</li>
     <li><strong>Vorlesen und Diktieren.</strong> Notizen können mit der Sprachausgabe Ihres Browsers oder Geräts vorgelesen werden; eine Stopp-Taste beendet das Vorlesen. Das Diktieren nutzt die Systemdiktierfunktion Ihres Geräts.</li>
     <li><strong>Formulare und Ansagen.</strong> Alle Eingabefelder haben einen Namen, den Screenreader vorlesen und die Sprachsteuerung ansprechen kann; Hinweise und Fehler sind mit dem Feld verknüpft. Fehler- und Erfolgsmeldungen werden angesagt, ebenso Phasenwechsel und die Warnungen 5 und 1 Minute vor dem Ende einer Phase auf der Fokus-Seite, fertige Antworten im Chat und die Zahl der Suchergebnisse. Seiten, die noch laden, melden das einmal.</li>
     <li><strong>Auswahl und Zustände.</strong> Screenreader melden, was ausgewählt, eingeschaltet oder aufgeklappt ist: Ansicht, Filter, Modus, Erscheinungsbild, Sprache, Tabs und Menüs. Tabs lassen sich mit den Pfeiltasten, Pos1 und Ende bedienen. Dekorative Symbole werden nicht vorgelesen. Zustände wie erreichte Ziele, Serientage, Runden, Dringlichkeit und die laufende Einheit sind zusätzlich durch Häkchen, Form oder Text erkennbar und nicht nur durch Farbe.</li>
     <li><strong>Überschriften.</strong> Jede Seite hat genau eine Hauptüberschrift und jede Karte eine eigene Überschrift, sodass Sie mit einem Screenreader von Abschnitt zu Abschnitt springen können. Nach einem Seitenwechsel steht der Fokus auf der Hauptüberschrift.</li>
+    <li><strong>Diagramme und Heatmaps.</strong> Jedes Diagramm hat eine gesprochene Zusammenfassung und eine Datentabelle für Screenreader. Die Zellen der Heatmaps sind keine Tastaturstopps; die Details eines Tages oder einer Stunde erreichen Sie über eigene Auswahlfelder. Die Stufen der Heatmaps heben sich deutlich vom Hintergrund ab, und mehrere Datenreihen sind zusätzlich durch Muster unterscheidbar. Kleine Bedienflächen haben eine Trefferfläche von mindestens 24 mal 24 Pixeln.</li>
   </ul>
 
   <h2 id="einschraenkungen">5. Bekannte Einschränkungen</h2>
@@ -104,8 +105,7 @@
   <ul>
     <li><strong>Ansagen des Fokus-Timers.</strong> Phasenwechsel und die Warnungen vor dem Ende einer Phase werden nur angesagt, solange die Fokus-Seite geöffnet ist. Auf anderen Seiten erscheint dafür nur die Benachrichtigung.</li>
     <li><strong>Wochentag-Auswahl.</strong> Ausgewählte Wochentage werden Screenreadern gemeldet, sind optisch aber nur an der Farbe zu erkennen.</li>
-    <li><strong>Diagramme und Heatmaps.</strong> Diagramme haben keine Textalternative; ihre Werte stehen nur als Hinweistext beim Darüberfahren bereit. Die Heatmaps bestehen aus mehreren hundert einzelnen Tastaturstopps und sind für Screenreader-Nutzer nicht brauchbar. Manche Informationen in Diagrammen und Heatmaps werden nur durch Farbe vermittelt, und einige Bedienflächen sind kleiner als 24 mal 24 Pixel.</li>
-    <li><strong>Textgröße.</strong> Die Textgröße der Weboberfläche ist fest, und die App folgt nicht der Einstellung „Größerer Text“ von iOS oder iPadOS. Einige Leisten haben eine feste Höhe, und bei Vergrößerung wird manchmal Text abgeschnitten.</li>
+    <li><strong>Textgröße.</strong> Die App für iPhone und iPad folgt der Einstellung „Größerer Text“ von iOS und iPadOS noch nicht. Bei den größten Textgrößen können sich im Kalender kurze, direkt aufeinanderfolgende Einheiten überlappen.</li>
     <li><strong>App-Hülle auf iPhone und iPad.</strong> Auf einem iPad mit externer Tastatur können die Pfeiltasten links und rechts im Kalender VoiceOver und die vollständige Tastaturnavigation stören. Die Fehlermeldung, die erscheint, wenn die App nicht starten kann, lässt sich nicht per Tastatur schließen. Die Beschriftung des Serveradress-Felds auf dem Startbildschirm stimmt nicht mit dem sichtbaren Text überein, was die Sprachsteuerung betrifft. Im hellen Erscheinungsbild zeigt die App beim Start kurz einen dunklen Blitz.</li>
     <li><strong>Kontrast.</strong> Die Farben von Text, Schaltflächen, Links und Fokusanzeigen wurden überarbeitet, damit sie im hellen und im dunklen Erscheinungsbild die Kontrastanforderungen erfüllen. Das ist nicht für jeden Bildschirm geprüft, der ein Konto erfordert, und die oben genannten Einschränkungen (zum Beispiel nur Farbe) bleiben bestehen.</li>
   </ul>
