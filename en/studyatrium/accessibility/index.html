@@ -24,7 +24,7 @@
 </header>
 <main id="content">
   <h1>Accessibility statement for StudyAtrium</h1>
-  <p class="meta">Version 1.2 · Last updated: 3 December 2026</p>
+  <p class="meta">Version 1.3 · Last updated: 3 December 2026</p>
 
   <div class="card note">
     <p><strong>In short.</strong> StudyAtrium is partially conformant with WCAG 2.2 level AA. Dark mode and reduced motion are supported. Contrast, larger text, VoiceOver and Voice Control are only partly supported, and the known gaps are listed in <a href="#limitations">section 5</a>. This statement is published voluntarily.</p>
@@ -94,12 +94,13 @@
     <li><strong>Text size.</strong> You can enlarge the web interface by zooming (pinch zoom is allowed, and so is browser zoom). The app does not yet follow the system text size setting and has no text size control of its own; see <a href="#limitations">section 5</a>.</li>
     <li><strong>Keyboard.</strong> Calendar sessions, notes, courses and the other main controls of the web interface can be reached and operated with the keyboard (Tab, Enter, Space); some details are still missing, see section 5. Ctrl+K (Cmd+K on Mac) opens the search. In the calendar, the left and right arrow keys change the week and the T key jumps to today; T works only while the focus is inside the calendar. Dialogs keep the focus inside, Escape closes them and the focus returns to where you came from.</li>
     <li><strong>Read-aloud and dictation.</strong> Notes can be read aloud with the speech output of your browser or device; a stop button ends it. Dictation uses the system keyboard dictation of your device.</li>
+    <li><strong>Forms and announcements.</strong> Every input field has a name that screen readers read and Voice Control can target, and hints and errors are linked to their field. Error and success messages are announced, and so are phase changes and the warnings 5 and 1 minutes before a phase ends on the Focus page, finished answers in the chat and the number of search results. Pages that are still loading say so once.</li>
   </ul>
 
   <h2 id="limitations">5. Known limitations</h2>
   <p>These are the areas that do not yet meet the criteria. Each of them is planned to be fixed; we do not give dates. This list is updated whenever a fix is published.</p>
   <ul>
-    <li><strong>Form fields and announcements.</strong> Some input fields have no programmatic label, so a screen reader may only say "edit text" and Voice Control cannot target them by name. Some error and save messages are not announced by screen readers. Changes during a focus session (a new phase or round), answers in the chat and the number of search results are not announced yet.</li>
+    <li><strong>Focus timer announcements.</strong> Phase changes and the warnings before a phase ends are announced only while the Focus page is open. On other pages only the notification appears.</li>
     <li><strong>Selected, on and open states.</strong> The selected view, filter, mode, theme and language, and tabs and the open or closed state of some buttons, are shown visually only and are not reported by screen readers. Some decorative symbols are read aloud.</li>
     <li><strong>Headings.</strong> Many pages have no proper heading structure, so heading navigation with a screen reader works poorly on Setup, Statistics and the dashboard.</li>
     <li><strong>Charts and heatmaps.</strong> Charts have no text alternative; their values are only available as hover text. The heatmaps consist of several hundred separate keyboard stops and are not usable by screen reader users. Some chart and heatmap information is conveyed by colour only, and some targets are smaller than 24 by 24 pixels.</li>
