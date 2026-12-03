@@ -24,7 +24,7 @@
 </header>
 <main id="inhalt">
   <h1>Barrierefreiheitserklärung für StudyAtrium</h1>
-  <p class="meta">Version 1.4 · Stand: 3. Dezember 2026</p>
+  <p class="meta">Version 1.5 · Stand: 3. Dezember 2026</p>
 
   <div class="card note">
     <p><strong>Kurz gesagt.</strong> StudyAtrium ist teilweise konform mit WCAG 2.2 Stufe AA. Dunkles Erscheinungsbild und reduzierte Bewegung werden unterstützt. Kontrast, größerer Text, VoiceOver und Sprachsteuerung werden nur teilweise unterstützt; die bekannten Lücken stehen in <a href="#einschraenkungen">Abschnitt 5</a>. Diese Erklärung wird freiwillig veröffentlicht.</p>
@@ -96,6 +96,7 @@
     <li><strong>Vorlesen und Diktieren.</strong> Notizen können mit der Sprachausgabe Ihres Browsers oder Geräts vorgelesen werden; eine Stopp-Taste beendet das Vorlesen. Das Diktieren nutzt die Systemdiktierfunktion Ihres Geräts.</li>
     <li><strong>Formulare und Ansagen.</strong> Alle Eingabefelder haben einen Namen, den Screenreader vorlesen und die Sprachsteuerung ansprechen kann; Hinweise und Fehler sind mit dem Feld verknüpft. Fehler- und Erfolgsmeldungen werden angesagt, ebenso Phasenwechsel und die Warnungen 5 und 1 Minute vor dem Ende einer Phase auf der Fokus-Seite, fertige Antworten im Chat und die Zahl der Suchergebnisse. Seiten, die noch laden, melden das einmal.</li>
     <li><strong>Auswahl und Zustände.</strong> Screenreader melden, was ausgewählt, eingeschaltet oder aufgeklappt ist: Ansicht, Filter, Modus, Erscheinungsbild, Sprache, Tabs und Menüs. Tabs lassen sich mit den Pfeiltasten, Pos1 und Ende bedienen. Dekorative Symbole werden nicht vorgelesen. Zustände wie erreichte Ziele, Serientage, Runden, Dringlichkeit und die laufende Einheit sind zusätzlich durch Häkchen, Form oder Text erkennbar und nicht nur durch Farbe.</li>
+    <li><strong>Überschriften.</strong> Jede Seite hat genau eine Hauptüberschrift und jede Karte eine eigene Überschrift, sodass Sie mit einem Screenreader von Abschnitt zu Abschnitt springen können. Nach einem Seitenwechsel steht der Fokus auf der Hauptüberschrift.</li>
   </ul>
 
   <h2 id="einschraenkungen">5. Bekannte Einschränkungen</h2>
@@ -103,7 +104,6 @@
   <ul>
     <li><strong>Ansagen des Fokus-Timers.</strong> Phasenwechsel und die Warnungen vor dem Ende einer Phase werden nur angesagt, solange die Fokus-Seite geöffnet ist. Auf anderen Seiten erscheint dafür nur die Benachrichtigung.</li>
     <li><strong>Wochentag-Auswahl.</strong> Ausgewählte Wochentage werden Screenreadern gemeldet, sind optisch aber nur an der Farbe zu erkennen.</li>
-    <li><strong>Überschriften.</strong> Viele Seiten haben keine saubere Überschriftenstruktur; die Navigation nach Überschriften mit einem Screenreader funktioniert daher in der Einrichtung, in den Statistiken und auf der Übersicht schlecht.</li>
     <li><strong>Diagramme und Heatmaps.</strong> Diagramme haben keine Textalternative; ihre Werte stehen nur als Hinweistext beim Darüberfahren bereit. Die Heatmaps bestehen aus mehreren hundert einzelnen Tastaturstopps und sind für Screenreader-Nutzer nicht brauchbar. Manche Informationen in Diagrammen und Heatmaps werden nur durch Farbe vermittelt, und einige Bedienflächen sind kleiner als 24 mal 24 Pixel.</li>
     <li><strong>Textgröße.</strong> Die Textgröße der Weboberfläche ist fest, und die App folgt nicht der Einstellung „Größerer Text“ von iOS oder iPadOS. Einige Leisten haben eine feste Höhe, und bei Vergrößerung wird manchmal Text abgeschnitten.</li>
     <li><strong>App-Hülle auf iPhone und iPad.</strong> Auf einem iPad mit externer Tastatur können die Pfeiltasten links und rechts im Kalender VoiceOver und die vollständige Tastaturnavigation stören. Die Fehlermeldung, die erscheint, wenn die App nicht starten kann, lässt sich nicht per Tastatur schließen. Die Beschriftung des Serveradress-Felds auf dem Startbildschirm stimmt nicht mit dem sichtbaren Text überein, was die Sprachsteuerung betrifft. Im hellen Erscheinungsbild zeigt die App beim Start kurz einen dunklen Blitz.</li>
