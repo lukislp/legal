@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accessibility statement for StudyAtrium – lktec.org</title>
+<meta name="description" content="Accessibility statement for the StudyAtrium app: conformance status, supported accessibility features per platform, known limitations and how to give feedback.">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" hreflang="de" href="/studyatrium/accessibility/">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="site-header">
+  <a class="brand" href="/en/">lktec.org <span>· Legal</span></a>
+  <nav aria-label="Language">
+    <ul class="lang-switch">
+      <li><a href="/studyatrium/accessibility/" hreflang="de" lang="de">DE</a></li>
+      <li><span aria-current="page" lang="en">EN</span></li>
+    </ul>
+  </nav>
+</header>
+<main id="content">
+  <h1>Accessibility statement for StudyAtrium</h1>
+  <p class="meta">Version 1.1 · Last updated: 3 December 2026</p>
+
+  <div class="card note">
+    <p><strong>In short.</strong> StudyAtrium is partially conformant with WCAG 2.2 level AA. Dark mode and reduced motion are supported. Contrast, larger text, VoiceOver and Voice Control are only partly supported, and the known gaps are listed in <a href="#limitations">section 5</a>. This statement is published voluntarily.</p>
+  </div>
+
+  <nav class="toc" aria-label="Contents">
+    <ol>
+      <li><a href="#commitment">Commitment and standard</a></li>
+      <li><a href="#status">Conformance status and method</a></li>
+      <li><a href="#features">Accessibility features per platform</a></li>
+      <li><a href="#use">How to use the features</a></li>
+      <li><a href="#limitations">Known limitations</a></li>
+      <li><a href="#languages">Languages</a></li>
+      <li><a href="#feedback">Feedback and contact</a></li>
+      <li><a href="#content-third-party">Third-party and user content</a></li>
+      <li><a href="#technical">Technical basis</a></li>
+      <li><a href="#legal">Legal note</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="commitment">1. Commitment and standard</h2>
+  <p>We want StudyAtrium to be usable by as many people as possible. The target is level AA of the <a href="https://www.w3.org/TR/WCAG22/">Web Content Accessibility Guidelines (WCAG) 2.2</a> for the web interface, which is also the user interface of the apps for iPhone, iPad and Android. For the parts that are built natively (widgets, Live Activity, Siri shortcuts, the Apple Watch app and the share extension) we also follow the criteria of Apple's Accessibility Nutrition Labels.</p>
+  <p>This statement covers the StudyAtrium app and web interface as published by the publisher. A StudyAtrium server is run by its own operator (see the <a href="/en/studyatrium/#server">privacy policy, section 5</a>); the operator is responsible for anything they add, change or host themselves.</p>
+
+  <h2 id="status">2. Conformance status and method</h2>
+  <p><strong>Status: partially conformant</strong> with WCAG 2.2 level AA, as of 3 December 2026. "Partially conformant" means that some parts of the content do not yet fully meet the standard. They are listed in <a href="#limitations">section 5</a>.</p>
+  <p>The status comes from a self-assessment; no external body has audited StudyAtrium. The methods were:</p>
+  <ul>
+    <li>A review of the source code of the web interface and of the native parts.</li>
+    <li>Automated checks with axe-core, which run in continuous integration on the public pages (sign-in and registration). Pages that require an account are not covered by these automated checks.</li>
+    <li>Manual testing with VoiceOver and with a keyboard on an iPhone (iOS 27), an iPad and an Apple Watch.</li>
+  </ul>
+  <p>Testing with Voice Control, with TalkBack on Android and with other browsers or assistive technologies has not been done systematically. Results for these are therefore marked as partial or not claimed.</p>
+
+  <h2 id="features">3. Accessibility features per platform</h2>
+  <p>The names in the first column are the names of Apple's Accessibility Nutrition Labels. "Web" is the web interface in a browser. It is also the whole user interface of the apps for iPhone, iPad and Android. "Partial" means that the feature works for some tasks or screens but not yet for all common tasks; see <a href="#limitations">section 5</a>.</p>
+  <div class="table-wrap">
+    <table>
+      <caption>Support for accessibility features, as of 3 December 2026</caption>
+      <thead>
+        <tr><th scope="col">Feature</th><th scope="col">iPhone</th><th scope="col">iPad</th><th scope="col">Apple Watch</th><th scope="col">Web</th><th scope="col">Android</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Dark Interface</th><td>Supported</td><td>Supported</td><td>Supported</td><td>Supported</td><td>Supported</td></tr>
+        <tr><th scope="row">Reduced Motion</th><td>Supported</td><td>Supported</td><td>Supported</td><td>Supported</td><td>Supported</td></tr>
+        <tr><th scope="row">Sufficient Contrast</th><td>Partial</td><td>Partial</td><td>Partial</td><td>Partial</td><td>Partial</td></tr>
+        <tr><th scope="row">Differentiate Without Color Alone</th><td>Partial</td><td>Partial</td><td>Partial</td><td>Partial</td><td>Partial</td></tr>
+        <tr><th scope="row">Larger Text</th><td>Partial</td><td>Partial</td><td>Partial</td><td>Partial</td><td>Partial</td></tr>
+        <tr><th scope="row">VoiceOver</th><td>Partial</td><td>Partial</td><td>Partial</td><td>Partial</td><td>Partial</td></tr>
+        <tr><th scope="row">Voice Control</th><td>Partial</td><td>Partial</td><td>Not applicable (not offered on Apple Watch)</td><td>Partial</td><td>Partial</td></tr>
+        <tr><th scope="row">Captions</th><td>Not applicable</td><td>Not applicable</td><td>Not applicable</td><td>Not applicable</td><td>Not applicable</td></tr>
+        <tr><th scope="row">Audio Descriptions</th><td>Not applicable</td><td>Not applicable</td><td>Not applicable</td><td>Not applicable</td><td>Not applicable</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul>
+    <li><strong>Captions and Audio Descriptions: not applicable.</strong> The app contains no video and no spoken-audio content. Read-aloud uses your own note text, which is already visible on screen.</li>
+    <li><strong>Android:</strong> the entries describe the web interface inside the Android app. The home-screen widget is a single control with one spoken description and larger text, its secondary text has sufficient contrast, and the app follows changes of the system font size. The Android app has not yet been tested with TalkBack.</li>
+    <li><strong>Apple Watch, widgets and Live Activity:</strong> the Apple Watch app, its complications, the home and lock screen widgets and the Live Activity name their controls, read rows and progress as one item, speak durations as words, do not read decorative symbols aloud, scale their text with the system text size, use muted text with sufficient contrast and announce a timer phase change to VoiceOver. The entries in the table stay "Partial" because the web interface, which is most of the app, does not yet meet the criteria.</li>
+    <li><strong>iOS share extension:</strong> when its inbox is full, it tells you instead of showing a false confirmation.</li>
+  </ul>
+
+  <h2 id="use">4. How to use the features</h2>
+  <ul>
+    <li><strong>Dark mode.</strong> The interface follows the appearance of your device or browser. You can also choose it in Setup, Appearance.</li>
+    <li><strong>Reduced motion.</strong> The app follows the system setting (Reduce Motion on Apple devices). When it is on, animations and transitions are switched off.</li>
+    <li><strong>Text size.</strong> You can enlarge the web interface by zooming (pinch zoom is allowed, and so is browser zoom). The app does not yet follow the system text size setting and has no text size control of its own; see <a href="#limitations">section 5</a>.</li>
+    <li><strong>Keyboard.</strong> Calendar sessions, notes, courses and the other main controls of the web interface can be reached and operated with the keyboard (Tab, Enter, Space); some details are still missing, see section 5. Ctrl+K (Cmd+K on Mac) opens the search. In the calendar, the left and right arrow keys change the week and the T key jumps to today; T works only while the focus is inside the calendar. Dialogs keep the focus inside, Escape closes them and the focus returns to where you came from.</li>
+    <li><strong>Read-aloud and dictation.</strong> Notes can be read aloud with the speech output of your browser or device; a stop button ends it. Dictation uses the system keyboard dictation of your device.</li>
+  </ul>
+
+  <h2 id="limitations">5. Known limitations</h2>
+  <p>These are the areas that do not yet meet the criteria. Each of them is planned to be fixed; we do not give dates. This list is updated whenever a fix is published.</p>
+  <ul>
+    <li><strong>Form fields and announcements.</strong> Some input fields have no programmatic label, so a screen reader may only say "edit text" and Voice Control cannot target them by name. Some error and save messages are not announced by screen readers. Changes during a focus session (a new phase or round), answers in the chat and the number of search results are not announced yet.</li>
+    <li><strong>Selected, on and open states.</strong> The selected view, filter, mode, theme and language, and tabs and the open or closed state of some buttons, are shown visually only and are not reported by screen readers. Some decorative symbols are read aloud.</li>
+    <li><strong>Headings.</strong> Many pages have no proper heading structure, so heading navigation with a screen reader works poorly on Setup, Statistics and the dashboard.</li>
+    <li><strong>Charts and heatmaps.</strong> Charts have no text alternative; their values are only available as hover text. The heatmaps consist of several hundred separate keyboard stops and are not usable by screen reader users. Some chart and heatmap information is conveyed by colour only, and some targets are smaller than 24 by 24 pixels.</li>
+    <li><strong>Text size.</strong> The text size of the web interface is fixed and the app does not follow the Larger Text setting of iOS or iPadOS. Some bars have a fixed height, and some text is clipped when enlarged.</li>
+    <li><strong>App shell on iPhone and iPad.</strong> On an iPad with a hardware keyboard, the left and right arrow keys in the calendar may interfere with VoiceOver and Full Keyboard Access. The error message shown when the app cannot start cannot be dismissed with a keyboard. The label of the server address field on the first-start screen does not match its visible text, which affects Voice Control. In light mode the app shows a dark flash on start.</li>
+    <li><strong>Contrast.</strong> The colours of text, buttons, links and focus indicators have been revised to meet the contrast requirements in light and dark mode. This has not been verified for every screen that requires an account, and the limitations above (for example colour only) remain.</li>
+  </ul>
+
+  <h2 id="languages">6. Languages</h2>
+  <p>The app and the web interface are available in 26 languages: Bulgarian, Croatian, Czech, Danish, Dutch, English, Estonian, Finnish, French, German, Greek, Hungarian, Irish, Italian, Latvian, Lithuanian, Maltese, Polish, Portuguese, Romanian, Russian, Slovak, Slovenian, Spanish, Swedish and Ukrainian. This includes widgets, the Live Activity, the Apple Watch app, the share extension and the Android notification. Siri phrases follow the language that is set for Siri. The language of the page is set so that screen readers pronounce the text correctly.</p>
+  <p>This statement is available in English and German.</p>
+
+  <h2 id="feedback">7. Feedback and contact</h2>
+  <p>If you meet a barrier that is not listed here, or cannot use a feature, please tell us. We read every message and will try to find another way to give you the information or function you need. We cannot promise a fixed response time.</p>
+  <div class="card">
+    <address>Lukas Körber<br>
+    Email: <a href="mailto:koerber.lukas@t-online.de">koerber.lukas@t-online.de</a></address>
+  </div>
+  <p>You can also report a barrier publicly as a <a href="https://github.com/lukislp/studylife/issues/new?labels=accessibility">GitHub issue with the label "accessibility"</a>. A GitHub account is required, and the issue is public: do not post personal data, passwords or server addresses you want to keep private. The legal notice is at <a href="https://lktec.org/en/imprint">lktec.org/en/imprint</a>.</p>
+
+  <h2 id="content-third-party">8. Third-party and user content</h2>
+  <ul>
+    <li><strong>Your own content.</strong> Notes, course names and similar text that you or the operator of your server enter are not checked for accessibility.</li>
+    <li><strong>Course colours.</strong> You can choose a colour for each course. It is used as a stripe or tint, and the text on it uses the standard text colour of the interface so that it stays readable.</li>
+    <li><strong>Add-ons.</strong> Add-ons from the marketplace of a self-hosted server (not offered in the App Store app) are provided by third parties and are not covered by this statement.</li>
+  </ul>
+
+  <h2 id="technical">9. Technical basis</h2>
+  <p>The web interface is built with HTML, ARIA and CSS in a Blazor application. On iPhone, iPad and Android it runs in the system web view of the app (WKWebView on Apple devices). The widgets, the Live Activity, the Apple Watch app and its complications are built with SwiftUI. The share extension and the Siri shortcuts are native as well.</p>
+  <p>Manual tests were made on an iPhone (iOS 27), an iPad and an Apple Watch with VoiceOver and a keyboard. The automated checks run in a Chromium-based browser. Other combinations of browser, operating system and assistive technology have not been tested systematically.</p>
+
+  <h2 id="legal">10. Legal note</h2>
+  <p>This statement is published voluntarily. The operator considers the European Accessibility Act (Directive (EU) 2019/882) and its German implementation, the Barrierefreiheitsstärkungsgesetz (BFSG), not applicable to StudyAtrium: the app is free of charge, it is not operated commercially, and the operator is a microenterprise. StudyAtrium still follows WCAG 2.2 level AA as its target.</p>
+  <p>The privacy policy is at <a href="/en/studyatrium/">legal.lktec.org/en/studyatrium/</a>, help and support are at <a href="/en/studyatrium/support/">legal.lktec.org/en/studyatrium/support/</a>.</p>
+</main>
+<footer class="site-footer">
+  <ul>
+    <li><a href="https://lktec.org/en/imprint">Legal notice</a></li>
+    <li><a href="/en/#this-website">Privacy on this website</a></li>
+    <li><a href="https://github.com/lukislp/legal/commits/main">Change history</a></li>
+    <li><a href="/studyatrium/accessibility/" hreflang="de">Deutsche Fassung</a></li>
+  </ul>
+</footer>
+</body>
+</html>
