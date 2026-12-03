@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barrierefreiheitserklärung StudyAtrium – lktec.org</title>
+<meta name="description" content="Barrierefreiheitserklärung der App StudyAtrium: Konformitätsstatus, unterstützte Bedienungshilfen je Plattform, bekannte Einschränkungen und Rückmeldemöglichkeiten.">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" hreflang="en" href="/en/studyatrium/accessibility/">
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<header class="site-header">
+  <a class="brand" href="/">lktec.org <span>· Rechtliches</span></a>
+  <nav aria-label="Sprache">
+    <ul class="lang-switch">
+      <li><span aria-current="page" lang="de">DE</span></li>
+      <li><a href="/en/studyatrium/accessibility/" hreflang="en" lang="en">EN</a></li>
+    </ul>
+  </nav>
+</header>
+<main id="inhalt">
+  <h1>Barrierefreiheitserklärung für StudyAtrium</h1>
+  <p class="meta">Version 1.0 · Stand: 3. Dezember 2026</p>
+
+  <div class="card note">
+    <p><strong>Kurz gesagt.</strong> StudyAtrium ist teilweise konform mit WCAG 2.2 Stufe AA. Dunkles Erscheinungsbild und reduzierte Bewegung werden unterstützt. Kontrast, größerer Text, VoiceOver und Sprachsteuerung werden nur teilweise unterstützt; die bekannten Lücken stehen in <a href="#einschraenkungen">Abschnitt 5</a>. Diese Erklärung wird freiwillig veröffentlicht.</p>
+  </div>
+
+  <nav class="toc" aria-label="Inhalt">
+    <ol>
+      <li><a href="#anspruch">Anspruch und Standard</a></li>
+      <li><a href="#status">Konformitätsstatus und Methode</a></li>
+      <li><a href="#funktionen">Bedienungshilfen je Plattform</a></li>
+      <li><a href="#nutzung">So nutzen Sie die Funktionen</a></li>
+      <li><a href="#einschraenkungen">Bekannte Einschränkungen</a></li>
+      <li><a href="#sprachen">Sprachen</a></li>
+      <li><a href="#rueckmeldung">Rückmeldung und Kontakt</a></li>
+      <li><a href="#inhalte-dritter">Inhalte Dritter und eigene Inhalte</a></li>
+      <li><a href="#technik">Technische Grundlage</a></li>
+      <li><a href="#rechtlich">Rechtlicher Hinweis</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="anspruch">1. Anspruch und Standard</h2>
+  <p>StudyAtrium soll für möglichst viele Menschen nutzbar sein. Ziel ist die Stufe AA der <a href="https://www.w3.org/TR/WCAG22/">Web Content Accessibility Guidelines (WCAG) 2.2</a> für die Weboberfläche, die zugleich die Oberfläche der Apps für iPhone, iPad und Android ist. Für die nativ gebauten Teile (Widgets, Live Activity, Siri-Kurzbefehle, die Apple-Watch-App und die Teilen-Erweiterung) richten wir uns zusätzlich nach den Kriterien der Accessibility Nutrition Labels von Apple.</p>
+  <p>Diese Erklärung gilt für die StudyAtrium-App und die Weboberfläche in der vom Herausgeber veröffentlichten Form. Einen StudyAtrium-Server betreibt jeweils der Betreiber selbst (siehe <a href="/studyatrium/#server">Datenschutzerklärung, Abschnitt 5</a>); er ist für alles verantwortlich, was er selbst hinzufügt, ändert oder bereitstellt.</p>
+
+  <h2 id="status">2. Konformitätsstatus und Methode</h2>
+  <p><strong>Status: teilweise konform</strong> mit WCAG 2.2 Stufe AA, Stand 3. Dezember 2026. „Teilweise konform“ bedeutet, dass einige Teile der Inhalte den Standard noch nicht vollständig erfüllen. Sie sind in <a href="#einschraenkungen">Abschnitt 5</a> aufgeführt.</p>
+  <p>Der Status beruht auf einer Selbstbewertung; keine externe Stelle hat StudyAtrium geprüft. Die Methoden waren:</p>
+  <ul>
+    <li>Eine Durchsicht des Quellcodes der Weboberfläche und der nativen Teile.</li>
+    <li>Automatische Prüfungen mit axe-core, die in der laufenden Integration (CI) für die öffentlichen Seiten (Anmeldung und Registrierung) laufen. Seiten, die ein Konto erfordern, decken diese automatischen Prüfungen nicht ab.</li>
+    <li>Manuelle Tests mit VoiceOver und mit einer Tastatur auf einem iPhone (iOS 27), einem iPad und einer Apple Watch.</li>
+  </ul>
+  <p>Tests mit Sprachsteuerung, mit TalkBack unter Android und mit anderen Browsern oder Hilfstechnologien wurden nicht systematisch durchgeführt. Die Ergebnisse dafür sind deshalb als teilweise oder gar nicht angegeben.</p>
+
+  <h2 id="funktionen">3. Bedienungshilfen je Plattform</h2>
+  <p>Die Bezeichnungen in der ersten Spalte entsprechen den Accessibility Nutrition Labels von Apple (hier mit den englischen Namen von Apple, in Klammern deutsch). „Web“ ist die Weboberfläche im Browser; sie ist zugleich die gesamte Oberfläche der Apps für iPhone, iPad und Android. „Teilweise“ bedeutet, dass die Funktion für einige Aufgaben oder Bildschirme funktioniert, aber noch nicht für alle gängigen Aufgaben; siehe <a href="#einschraenkungen">Abschnitt 5</a>.</p>
+  <div class="table-wrap">
+    <table>
+      <caption>Unterstützung von Bedienungshilfen, Stand 3. Dezember 2026</caption>
+      <thead>
+        <tr><th scope="col">Funktion</th><th scope="col">iPhone</th><th scope="col">iPad</th><th scope="col">Apple Watch</th><th scope="col">Web</th><th scope="col">Android</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Dark Interface (dunkles Erscheinungsbild)</th><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td></tr>
+        <tr><th scope="row">Reduced Motion (Bewegung reduzieren)</th><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td></tr>
+        <tr><th scope="row">Sufficient Contrast (ausreichender Kontrast)</th><td>Teilweise</td><td>Teilweise</td><td>Teilweise</td><td>Teilweise</td><td>Teilweise</td></tr>
+        <tr><th scope="row">Differentiate Without Color Alone (nicht nur durch Farbe unterscheiden)</th><td>Teilweise</td><td>Teilweise</td><td>Teilweise</td><td>Teilweise</td><td>Teilweise</td></tr>
+        <tr><th scope="row">Larger Text (größerer Text)</th><td>Teilweise</td><td>Teilweise</td><td>Teilweise</td><td>Teilweise</td><td>Teilweise</td></tr>
+        <tr><th scope="row">VoiceOver</th><td>Teilweise</td><td>Teilweise</td><td>Teilweise</td><td>Teilweise</td><td>Teilweise</td></tr>
+        <tr><th scope="row">Voice Control (Sprachsteuerung)</th><td>Teilweise</td><td>Teilweise</td><td>Nicht zutreffend (auf der Apple Watch nicht angeboten)</td><td>Teilweise</td><td>Teilweise</td></tr>
+        <tr><th scope="row">Captions (Untertitel)</th><td>Nicht zutreffend</td><td>Nicht zutreffend</td><td>Nicht zutreffend</td><td>Nicht zutreffend</td><td>Nicht zutreffend</td></tr>
+        <tr><th scope="row">Audio Descriptions (Audiodeskription)</th><td>Nicht zutreffend</td><td>Nicht zutreffend</td><td>Nicht zutreffend</td><td>Nicht zutreffend</td><td>Nicht zutreffend</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul>
+    <li><strong>Untertitel und Audiodeskription: nicht zutreffend.</strong> Die App enthält weder Video noch gesprochene Audioinhalte. Das Vorlesen verwendet Ihren eigenen Notiztext, der bereits auf dem Bildschirm steht.</li>
+    <li><strong>Android:</strong> Die Angaben beschreiben die Weboberfläche in der Android-App. Die Android-App wurde noch nicht mit TalkBack getestet.</li>
+    <li><strong>Apple Watch:</strong> VoiceOver und größerer Text beziehen sich auf die Apple-Watch-App, ihre Widgets und Komplikationen.</li>
+  </ul>
+
+  <h2 id="nutzung">4. So nutzen Sie die Funktionen</h2>
+  <ul>
+    <li><strong>Dunkles Erscheinungsbild.</strong> Die Oberfläche folgt dem Erscheinungsbild Ihres Geräts oder Browsers. Sie können es auch unter Einrichtung, Erscheinungsbild wählen.</li>
+    <li><strong>Bewegung reduzieren.</strong> Die App folgt der Systemeinstellung (auf Apple-Geräten „Bewegung reduzieren“). Ist sie eingeschaltet, sind Animationen und Übergänge abgeschaltet.</li>
+    <li><strong>Textgröße.</strong> Die Weboberfläche lässt sich durch Zoomen vergrößern (Zoomen per Fingergeste ist erlaubt, ebenso der Browser-Zoom). Die App folgt noch nicht der Systemeinstellung für die Textgröße und hat noch keine eigene Einstellung dafür; siehe <a href="#einschraenkungen">Abschnitt 5</a>.</li>
+    <li><strong>Tastatur.</strong> Kalendereinheiten, Notizen, Kurse und die übrigen wichtigen Bedienelemente der Weboberfläche lassen sich mit der Tastatur erreichen und bedienen (Tab, Eingabe, Leertaste); einige Details fehlen noch, siehe Abschnitt 5. Strg+K (Cmd+K auf dem Mac) öffnet die Suche. Im Kalender wechseln die Pfeiltasten links und rechts die Woche, und die Taste T springt zu heute; T wirkt nur, solange der Fokus im Kalender liegt. Dialoge halten den Fokus in sich, Escape schließt sie, und der Fokus kehrt dorthin zurück, wo Sie herkamen.</li>
+    <li><strong>Vorlesen und Diktieren.</strong> Notizen können mit der Sprachausgabe Ihres Browsers oder Geräts vorgelesen werden; eine Stopp-Taste beendet das Vorlesen. Das Diktieren nutzt die Systemdiktierfunktion Ihres Geräts.</li>
+  </ul>
+
+  <h2 id="einschraenkungen">5. Bekannte Einschränkungen</h2>
+  <p>Dies sind die Bereiche, die die Kriterien noch nicht erfüllen. Für jeden ist eine Behebung geplant; Termine nennen wir nicht. Diese Liste wird aktualisiert, sobald eine Behebung veröffentlicht ist.</p>
+  <ul>
+    <li><strong>Formularfelder und Ansagen.</strong> Einige Eingabefelder haben keine programmatische Beschriftung; ein Screenreader sagt dann nur „Textfeld“, und die Sprachsteuerung kann sie nicht über ihren Namen ansprechen. Einige Fehler- und Speichermeldungen werden von Screenreadern nicht angesagt. Änderungen während einer Fokus-Sitzung (neue Phase oder Runde), Antworten im Chat und die Zahl der Suchergebnisse werden noch nicht angesagt.</li>
+    <li><strong>Zustände „ausgewählt“, „an“ und „geöffnet“.</strong> Die gewählte Ansicht, der Filter, der Modus, das Erscheinungsbild und die Sprache sowie Tabs und der geöffnete oder geschlossene Zustand mancher Schaltflächen werden nur visuell gezeigt und von Screenreadern nicht gemeldet. Einige dekorative Symbole werden vorgelesen.</li>
+    <li><strong>Überschriften.</strong> Viele Seiten haben keine saubere Überschriftenstruktur; die Navigation nach Überschriften mit einem Screenreader funktioniert daher in der Einrichtung, in den Statistiken und auf der Übersicht schlecht.</li>
+    <li><strong>Diagramme und Heatmaps.</strong> Diagramme haben keine Textalternative; ihre Werte stehen nur als Hinweistext beim Darüberfahren bereit. Die Heatmaps bestehen aus mehreren hundert einzelnen Tastaturstopps und sind für Screenreader-Nutzer nicht brauchbar. Manche Informationen in Diagrammen und Heatmaps werden nur durch Farbe vermittelt, und einige Bedienflächen sind kleiner als 24 mal 24 Pixel.</li>
+    <li><strong>Textgröße.</strong> Die Textgröße der Weboberfläche ist fest, und die App folgt nicht der Einstellung „Größerer Text“ von iOS oder iPadOS. Einige Leisten haben eine feste Höhe, und bei Vergrößerung wird manchmal Text abgeschnitten.</li>
+    <li><strong>App-Hülle auf iPhone und iPad.</strong> Auf einem iPad mit externer Tastatur können die Pfeiltasten links und rechts im Kalender VoiceOver und die vollständige Tastaturnavigation stören. Die Fehlermeldung, die erscheint, wenn die App nicht starten kann, lässt sich nicht per Tastatur schließen. Die Beschriftung des Serveradress-Felds auf dem Startbildschirm stimmt nicht mit dem sichtbaren Text überein, was die Sprachsteuerung betrifft. Im hellen Erscheinungsbild zeigt die App beim Start kurz einen dunklen Blitz.</li>
+    <li><strong>Widgets, Live Activity und Apple Watch.</strong> Einige Symbole und Emojis werden mit ihren Namen vorgelesen. Einige Schaltflächen nur mit Symbol haben keinen stabilen Namen für Hilfstechnologien. Manche Texte sind zu klein oder skalieren nicht mit der Systemtextgröße, manche Nebentexte haben geringen Kontrast, und ein Phasenwechsel im Timer der Watch wird nur per Haptik signalisiert.</li>
+    <li><strong>Android-Widget und Teilen-Erweiterung.</strong> Das Android-Widget hat mehrere identische Bedienflächen, kürzt große Schrift ab und liest Symbole vor. Die Teilen-Erweiterung meldet nicht, wenn ihr Eingang voll ist und der Text nicht gespeichert werden konnte. Die Android-App behandelt Änderungen der System-Schriftgröße noch nicht ausdrücklich.</li>
+    <li><strong>Kontrast.</strong> Die Farben von Text, Schaltflächen, Links und Fokusanzeigen wurden überarbeitet, damit sie im hellen und im dunklen Erscheinungsbild die Kontrastanforderungen erfüllen. Das ist nicht für jeden Bildschirm geprüft, der ein Konto erfordert, und die oben genannten Einschränkungen (nur Farbe, gedämpfter Text in Widgets) bleiben bestehen.</li>
+  </ul>
+
+  <h2 id="sprachen">6. Sprachen</h2>
+  <p>Die App und die Weboberfläche gibt es in 26 Sprachen: Bulgarisch, Dänisch, Deutsch, Englisch, Estnisch, Finnisch, Französisch, Griechisch, Irisch, Italienisch, Kroatisch, Lettisch, Litauisch, Maltesisch, Niederländisch, Polnisch, Portugiesisch, Rumänisch, Russisch, Schwedisch, Slowakisch, Slowenisch, Spanisch, Tschechisch, Ukrainisch und Ungarisch. Das umfasst Widgets, die Live Activity, die Apple-Watch-App, die Teilen-Erweiterung und die Android-Benachrichtigung. Siri-Formulierungen folgen der für Siri eingestellten Sprache. Die Sprache der Seite ist so gesetzt, dass Screenreader den Text richtig aussprechen.</p>
+  <p>Diese Erklärung gibt es auf Deutsch und Englisch.</p>
+
+  <h2 id="rueckmeldung">7. Rückmeldung und Kontakt</h2>
+  <p>Wenn Sie auf eine Barriere stoßen, die hier nicht aufgeführt ist, oder eine Funktion nicht nutzen können, sagen Sie es uns bitte. Wir lesen jede Nachricht und versuchen, Ihnen die benötigte Information oder Funktion auf einem anderen Weg zugänglich zu machen. Eine feste Antwortzeit können wir nicht zusagen.</p>
+  <div class="card">
+    <address>Lukas Körber<br>
+    E-Mail: <a href="mailto:koerber.lukas@t-online.de">koerber.lukas@t-online.de</a></address>
+  </div>
+  <p>Sie können eine Barriere auch öffentlich als <a href="https://github.com/lukislp/studylife/issues/new?labels=accessibility">GitHub-Issue mit dem Label „accessibility“</a> melden. Dafür ist ein GitHub-Konto nötig, und das Issue ist öffentlich: Posten Sie keine personenbezogenen Daten, Passwörter oder Serveradressen, die privat bleiben sollen. Das Impressum steht unter <a href="https://lktec.org/impressum">lktec.org/impressum</a>.</p>
+
+  <h2 id="inhalte-dritter">8. Inhalte Dritter und eigene Inhalte</h2>
+  <ul>
+    <li><strong>Ihre eigenen Inhalte.</strong> Notizen, Kursnamen und ähnliche Texte, die Sie oder der Betreiber Ihres Servers eingeben, werden nicht auf Barrierefreiheit geprüft.</li>
+    <li><strong>Kursfarben.</strong> Sie können für jeden Kurs eine Farbe wählen. Sie wird als Streifen oder Tönung verwendet, und der Text darauf nutzt die Standardtextfarbe der Oberfläche, damit er lesbar bleibt.</li>
+    <li><strong>Erweiterungen.</strong> Erweiterungen aus dem Marktplatz eines selbst betriebenen Servers (in der App-Store-App nicht angeboten) stammen von Dritten und fallen nicht unter diese Erklärung.</li>
+  </ul>
+
+  <h2 id="technik">9. Technische Grundlage</h2>
+  <p>Die Weboberfläche ist mit HTML, ARIA und CSS in einer Blazor-Anwendung gebaut. Auf iPhone, iPad und Android läuft sie in der System-Webansicht der App (auf Apple-Geräten WKWebView). Die Widgets, die Live Activity, die Apple-Watch-App und ihre Komplikationen sind mit SwiftUI gebaut. Die Teilen-Erweiterung und die Siri-Kurzbefehle sind ebenfalls nativ.</p>
+  <p>Manuelle Tests wurden auf einem iPhone (iOS 27), einem iPad und einer Apple Watch mit VoiceOver und einer Tastatur durchgeführt. Die automatischen Prüfungen laufen in einem Chromium-basierten Browser. Andere Kombinationen aus Browser, Betriebssystem und Hilfstechnologie wurden nicht systematisch getestet.</p>
+
+  <h2 id="rechtlich">10. Rechtlicher Hinweis</h2>
+  <p>Diese Erklärung wird freiwillig veröffentlicht. Der Betreiber hält den European Accessibility Act (Richtlinie (EU) 2019/882) und seine deutsche Umsetzung, das Barrierefreiheitsstärkungsgesetz (BFSG), auf StudyAtrium für nicht anwendbar: Die App ist kostenlos, sie wird nicht gewerblich betrieben, und der Betreiber ist ein Kleinstunternehmen. StudyAtrium verfolgt dennoch WCAG 2.2 Stufe AA als Ziel.</p>
+  <p>Die Datenschutzerklärung steht unter <a href="/studyatrium/">legal.lktec.org/studyatrium/</a>, Hilfe und Support unter <a href="/studyatrium/support/">legal.lktec.org/studyatrium/support/</a>.</p>
+</main>
+<footer class="site-footer">
+  <ul>
+    <li><a href="https://lktec.org/impressum">Impressum</a></li>
+    <li><a href="/#diese-website">Datenschutz auf dieser Website</a></li>
+    <li><a href="https://github.com/lukislp/legal/commits/main">Änderungsverlauf</a></li>
+    <li><a href="/en/studyatrium/accessibility/" hreflang="en">English version</a></li>
+  </ul>
+</footer>
+</body>
+</html>
