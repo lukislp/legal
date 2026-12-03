@@ -35,7 +35,7 @@ PRIVACY = {
 HISTORY = "https://github.com/lukislp/legal/commits/main"
 # Anchors that are linked from outside this repository (apps, other sites); the same id in
 # both languages so a link can switch language without changing the fragment.
-STUDYATRIUM_ANCHORS = ("instances", "review-instance", "own-use", "website", "push-relay")
+STUDYATRIUM_ANCHORS = ("instances", "review-instance", "own-use", "website", "push-relay", "voice-bridge")
 STABLE_ANCHORS = {
     "studyatrium/index.html": STUDYATRIUM_ANCHORS,
     "en/studyatrium/index.html": STUDYATRIUM_ANCHORS,
