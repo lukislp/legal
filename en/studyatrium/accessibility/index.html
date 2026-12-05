@@ -24,10 +24,10 @@
 </header>
 <main id="content">
   <h1>Accessibility statement for StudyAtrium</h1>
-  <p class="meta">Version 1.7 · Last updated: 4 December 2026</p>
+  <p class="meta">Version 1.8 · Last updated: 5 December 2026</p>
 
   <div class="card note">
-    <p><strong>In short.</strong> StudyAtrium is partially conformant with WCAG 2.2 level AA. Dark mode and reduced motion are supported. Contrast, larger text, VoiceOver and Voice Control are only partly supported, and the known gaps are listed in <a href="#limitations">section 5</a>. This statement is published voluntarily.</p>
+    <p><strong>In short.</strong> StudyAtrium is partially conformant with WCAG 2.2 level AA. On iPhone, iPad and the web, all listed accessibility features are supported; on Apple Watch all except VoiceOver (not yet verified); on Android partly. The known gaps, including the focus timer announcements and the Android app not yet being tested, are listed in <a href="#limitations">section 5</a>. This statement is published voluntarily.</p>
   </div>
 
   <nav class="toc" aria-label="Contents">
@@ -50,31 +50,31 @@
   <p>This statement covers the StudyAtrium app and web interface as published by the publisher. A StudyAtrium server is run by its own operator (see the <a href="/en/studyatrium/#server">privacy policy, section 5</a>); the operator is responsible for anything they add, change or host themselves.</p>
 
   <h2 id="status">2. Conformance status and method</h2>
-  <p><strong>Status: partially conformant</strong> with WCAG 2.2 level AA, as of 3 December 2026. "Partially conformant" means that some parts of the content do not yet fully meet the standard. They are listed in <a href="#limitations">section 5</a>.</p>
+  <p><strong>Status: partially conformant</strong> with WCAG 2.2 level AA, as of 5 December 2026. "Partially conformant" means that some parts of the content do not yet fully meet the standard. They are listed in <a href="#limitations">section 5</a>.</p>
   <p>The status comes from a self-assessment; no external body has audited StudyAtrium. The methods were:</p>
   <ul>
     <li>A review of the source code of the web interface and of the native parts.</li>
     <li>Automated checks with axe-core, which run in continuous integration on the public pages (sign-in and registration). Pages that require an account are not covered by these automated checks.</li>
-    <li>Manual testing with VoiceOver and with a keyboard on an iPhone (iOS 27), an iPad and an Apple Watch.</li>
+    <li>Manual testing with VoiceOver and with a keyboard on an iPhone (iOS 27), an iPad and an Apple Watch. This also covered Voice Control on iPhone and iPad, Dynamic Type up to the largest size on iPhone and iPad, and text size, contrast, grayscale and Reduce Motion on Apple Watch.</li>
   </ul>
-  <p>Testing with Voice Control, with TalkBack on Android and with other browsers or assistive technologies has not been done systematically. Results for these are therefore marked as partial or not claimed.</p>
+  <p>Testing with TalkBack on Android and with other browsers or assistive technologies has not been done systematically. Results for these are therefore marked as partial or not claimed.</p>
 
   <h2 id="features">3. Accessibility features per platform</h2>
   <p>The names in the first column are the names of Apple's Accessibility Nutrition Labels. "Web" is the web interface in a browser. It is also the whole user interface of the apps for iPhone, iPad and Android. "Partial" means that the feature works for some tasks or screens but not yet for all common tasks; see <a href="#limitations">section 5</a>.</p>
   <div class="table-wrap">
     <table>
-      <caption>Support for accessibility features, as of 3 December 2026</caption>
+      <caption>Support for accessibility features, as of 5 December 2026</caption>
       <thead>
         <tr><th scope="col">Feature</th><th scope="col">iPhone</th><th scope="col">iPad</th><th scope="col">Apple Watch</th><th scope="col">Web</th><th scope="col">Android</th></tr>
       </thead>
       <tbody>
         <tr><th scope="row">Dark Interface</th><td>Supported</td><td>Supported</td><td>Supported</td><td>Supported</td><td>Supported</td></tr>
         <tr><th scope="row">Reduced Motion</th><td>Supported</td><td>Supported</td><td>Supported</td><td>Supported</td><td>Supported</td></tr>
-        <tr><th scope="row">Sufficient Contrast</th><td>Partial</td><td>Partial</td><td>Partial</td><td>Partial</td><td>Partial</td></tr>
-        <tr><th scope="row">Differentiate Without Color Alone</th><td>Partial</td><td>Partial</td><td>Partial</td><td>Partial</td><td>Partial</td></tr>
-        <tr><th scope="row">Larger Text</th><td>Partial</td><td>Partial</td><td>Partial</td><td>Partial</td><td>Partial</td></tr>
-        <tr><th scope="row">VoiceOver</th><td>Partial</td><td>Partial</td><td>Partial</td><td>Partial</td><td>Partial</td></tr>
-        <tr><th scope="row">Voice Control</th><td>Partial</td><td>Partial</td><td>Not applicable (not offered on Apple Watch)</td><td>Partial</td><td>Partial</td></tr>
+        <tr><th scope="row">Sufficient Contrast</th><td>Supported</td><td>Supported</td><td>Supported</td><td>Supported</td><td>Partial</td></tr>
+        <tr><th scope="row">Differentiate Without Color Alone</th><td>Supported</td><td>Supported</td><td>Supported</td><td>Supported</td><td>Partial</td></tr>
+        <tr><th scope="row">Larger Text</th><td>Supported</td><td>Supported</td><td>Supported</td><td>Supported</td><td>Partial</td></tr>
+        <tr><th scope="row">VoiceOver</th><td>Supported</td><td>Supported</td><td>Partial</td><td>Supported</td><td>Partial</td></tr>
+        <tr><th scope="row">Voice Control</th><td>Supported</td><td>Supported</td><td>Not applicable (not offered on Apple Watch)</td><td>Supported</td><td>Partial</td></tr>
         <tr><th scope="row">Captions</th><td>Not applicable</td><td>Not applicable</td><td>Not applicable</td><td>Not applicable</td><td>Not applicable</td></tr>
         <tr><th scope="row">Audio Descriptions</th><td>Not applicable</td><td>Not applicable</td><td>Not applicable</td><td>Not applicable</td><td>Not applicable</td></tr>
       </tbody>
@@ -82,8 +82,8 @@
   </div>
   <ul>
     <li><strong>Captions and Audio Descriptions: not applicable.</strong> The app contains no video and no spoken-audio content. Read-aloud uses your own note text, which is already visible on screen.</li>
-    <li><strong>Android:</strong> the entries describe the web interface inside the Android app. The home-screen widget is a single control with one spoken description and larger text, its secondary text has sufficient contrast, and the app follows changes of the system font size. The Android app has not yet been tested with TalkBack.</li>
-    <li><strong>Apple Watch, widgets and Live Activity:</strong> the Apple Watch app, its complications, the home and lock screen widgets and the Live Activity name their controls, read rows and progress as one item, speak durations as words, do not read decorative symbols aloud, scale their text with the system text size, use muted text with sufficient contrast and announce a timer phase change to VoiceOver. The entries in the table stay "Partial" because the web interface, which is most of the app, does not yet meet the criteria.</li>
+    <li><strong>Android:</strong> the entries describe the web interface inside the Android app. The home-screen widget is a single control with one spoken description and larger text, its secondary text has sufficient contrast, and the app follows changes of the system font size. The font size follows the system up to 200 percent (not yet tested on an Android device). The Android app has not yet been tested with TalkBack.</li>
+    <li><strong>Apple Watch, widgets and Live Activity:</strong> the Apple Watch app, its complications, the home and lock screen widgets and the Live Activity name their controls, read rows and progress as one item, speak durations as words, do not read decorative symbols aloud, scale their text with the system text size, use muted text with sufficient contrast and announce a timer phase change to VoiceOver. For VoiceOver, Apple Watch is "Partial": the controls of the watch app are labelled and the focus order is right, but the spoken output has not yet been verified by ear on the watch.</li>
     <li><strong>iOS share extension:</strong> when its inbox is full, it tells you instead of showing a false confirmation.</li>
   </ul>
 
@@ -91,8 +91,8 @@
   <ul>
     <li><strong>Dark mode.</strong> The interface follows the appearance of your device or browser. You can also choose it in Setup, Appearance.</li>
     <li><strong>Reduced motion.</strong> The app follows the system setting (Reduce Motion on Apple devices). When it is on, animations and transitions are switched off.</li>
-    <li><strong>Text size.</strong> The web interface follows your browser's font size. In Setup, Appearance you can also choose the text size yourself (System, or S to XXL, up to twice the size); the choice applies to that device. Bars grow with the text, and longer texts wrap onto two lines instead of being cut off. Pinch zoom and browser zoom still work. The iPhone and iPad app does not yet follow the system Larger Text setting; see <a href="#limitations">section 5</a>.</li>
-    <li><strong>Keyboard.</strong> Calendar sessions, notes, courses and the other main controls of the web interface can be reached and operated with the keyboard (Tab, Enter, Space); some details are still missing, see section 5. Ctrl+K (Cmd+K on Mac) opens the search. In the calendar, the left and right arrow keys change the week and the T key jumps to today; T works only while the focus is inside the calendar. Dialogs keep the focus inside, Escape closes them and the focus returns to where you came from.</li>
+    <li><strong>Text size.</strong> The iPhone and iPad apps (and the Android app) follow the system text size (Larger Text, Dynamic Type), capped at twice the normal size. They have no text size picker of their own and no pinch zoom. The web interface follows your browser's font size and also offers its own picker in Setup, Appearance (System, or S to XXL, up to twice the size); browser zoom and pinch zoom remain possible on the web. Content reflows: rows wrap, wide charts scroll inside their own frame, the calendar scrolls, and dialogs scroll.</li>
+    <li><strong>Keyboard.</strong> Calendar sessions, notes, courses and the other main controls of the web interface can be reached and operated with the keyboard (Tab, Enter, Space). Ctrl+K (Cmd+K on Mac) opens the search. In the calendar, the left and right arrow keys change the week and the T key jumps to today; T works only while the focus is inside the calendar. Dialogs keep the focus inside, Escape closes them and the focus returns to where you came from.</li>
     <li><strong>Read-aloud and dictation.</strong> Notes can be read aloud with the speech output of your browser or device; a stop button ends it. Dictation uses the system keyboard dictation of your device.</li>
     <li><strong>Forms and announcements.</strong> Every input field has a name that screen readers read and Voice Control can target, and hints and errors are linked to their field. Error and success messages are announced, and so are phase changes and the warnings 5 and 1 minutes before a phase ends on the Focus page, finished answers in the chat and the number of search results. Pages that are still loading say so once.</li>
     <li><strong>Selection and state.</strong> Screen readers report what is selected, on or expanded: view, filter, mode, theme, language, tabs and menus. Tabs work with the arrow keys, Home and End. Decorative symbols are not read aloud. States such as met goals, streak days, rounds, urgency and the running session are also shown by a check mark, shape or text, not by colour only.</li>
@@ -104,14 +104,12 @@
   <p>These are the areas that do not yet meet the criteria. Each of them is planned to be fixed; we do not give dates. This list is updated whenever a fix is published.</p>
   <ul>
     <li><strong>Focus timer announcements.</strong> Phase changes and the warnings before a phase ends are announced only while the Focus page is open. On other pages only the notification appears.</li>
-    <li><strong>Weekday selection.</strong> Selected weekdays are reported to screen readers, but visually they are shown by colour only.</li>
-    <li><strong>Text size.</strong> The iPhone and iPad app does not yet follow the Larger Text setting of iOS and iPadOS.</li>
-    <li><strong>App shell on iPhone and iPad.</strong> On an iPad with a hardware keyboard, the left and right arrow keys in the calendar may interfere with VoiceOver and Full Keyboard Access. The error message shown when the app cannot start cannot be dismissed with a keyboard. The label of the server address field on the first-start screen does not match its visible text, which affects Voice Control. In light mode the app shows a dark flash on start.</li>
-    <li><strong>Contrast.</strong> The colours of text, buttons, links and focus indicators have been revised to meet the contrast requirements in light and dark mode. This has not been verified for every screen that requires an account, and the limitations above (for example colour only) remain.</li>
+    <li><strong>Apple Watch.</strong> The spoken VoiceOver output of the watch app has not yet been verified by ear.</li>
+    <li><strong>Android.</strong> The Android app has not yet been tested with TalkBack and at the largest system font size.</li>
   </ul>
 
   <h2 id="languages">6. Languages</h2>
-  <p>The app and the web interface are available in 26 languages: Bulgarian, Croatian, Czech, Danish, Dutch, English, Estonian, Finnish, French, German, Greek, Hungarian, Irish, Italian, Latvian, Lithuanian, Maltese, Polish, Portuguese, Romanian, Russian, Slovak, Slovenian, Spanish, Swedish and Ukrainian. This includes widgets, the Live Activity, the Apple Watch app, the share extension and the Android notification. Siri phrases follow the language that is set for Siri. The language of the page is set so that screen readers pronounce the text correctly.</p>
+  <p>The app and the web interface are available in 27 languages: Bulgarian, Chinese (Simplified), Croatian, Czech, Danish, Dutch, English, Estonian, Finnish, French, German, Greek, Hungarian, Irish, Italian, Latvian, Lithuanian, Maltese, Polish, Portuguese, Romanian, Russian, Slovak, Slovenian, Spanish, Swedish and Ukrainian. This includes widgets, the Live Activity, the Apple Watch app, the share extension and the Android notification. Siri phrases follow the language that is set for Siri. The language of the page is set so that screen readers pronounce the text correctly.</p>
   <p>This statement is available in English and German.</p>
 
   <h2 id="feedback">7. Feedback and contact</h2>
