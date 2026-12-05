@@ -24,10 +24,10 @@
 </header>
 <main id="inhalt">
   <h1>Barrierefreiheitserklärung für StudyAtrium</h1>
-  <p class="meta">Version 1.7 · Stand: 4. Dezember 2026</p>
+  <p class="meta">Version 1.8 · Stand: 5. Dezember 2026</p>
 
   <div class="card note">
-    <p><strong>Kurz gesagt.</strong> StudyAtrium ist teilweise konform mit WCAG 2.2 Stufe AA. Dunkles Erscheinungsbild und reduzierte Bewegung werden unterstützt. Kontrast, größerer Text, VoiceOver und Sprachsteuerung werden nur teilweise unterstützt; die bekannten Lücken stehen in <a href="#einschraenkungen">Abschnitt 5</a>. Diese Erklärung wird freiwillig veröffentlicht.</p>
+    <p><strong>Kurz gesagt.</strong> StudyAtrium ist teilweise konform mit WCAG 2.2 Stufe AA. Auf iPhone, iPad und im Web werden alle aufgeführten Bedienungshilfen unterstützt, auf der Apple Watch alle außer VoiceOver (noch nicht verifiziert), auf Android teilweise. Die bekannten Lücken, darunter die Ansagen des Fokus-Timers und die noch nicht getestete Android-App, stehen in <a href="#einschraenkungen">Abschnitt 5</a>. Diese Erklärung wird freiwillig veröffentlicht.</p>
   </div>
 
   <nav class="toc" aria-label="Inhalt">
@@ -50,31 +50,31 @@
   <p>Diese Erklärung gilt für die StudyAtrium-App und die Weboberfläche in der vom Herausgeber veröffentlichten Form. Einen StudyAtrium-Server betreibt jeweils der Betreiber selbst (siehe <a href="/studyatrium/#server">Datenschutzerklärung, Abschnitt 5</a>); er ist für alles verantwortlich, was er selbst hinzufügt, ändert oder bereitstellt.</p>
 
   <h2 id="status">2. Konformitätsstatus und Methode</h2>
-  <p><strong>Status: teilweise konform</strong> mit WCAG 2.2 Stufe AA, Stand 3. Dezember 2026. „Teilweise konform“ bedeutet, dass einige Teile der Inhalte den Standard noch nicht vollständig erfüllen. Sie sind in <a href="#einschraenkungen">Abschnitt 5</a> aufgeführt.</p>
+  <p><strong>Status: teilweise konform</strong> mit WCAG 2.2 Stufe AA, Stand 5. Dezember 2026. „Teilweise konform“ bedeutet, dass einige Teile der Inhalte den Standard noch nicht vollständig erfüllen. Sie sind in <a href="#einschraenkungen">Abschnitt 5</a> aufgeführt.</p>
   <p>Der Status beruht auf einer Selbstbewertung; keine externe Stelle hat StudyAtrium geprüft. Die Methoden waren:</p>
   <ul>
     <li>Eine Durchsicht des Quellcodes der Weboberfläche und der nativen Teile.</li>
     <li>Automatische Prüfungen mit axe-core, die in der laufenden Integration (CI) für die öffentlichen Seiten (Anmeldung und Registrierung) laufen. Seiten, die ein Konto erfordern, decken diese automatischen Prüfungen nicht ab.</li>
-    <li>Manuelle Tests mit VoiceOver und mit einer Tastatur auf einem iPhone (iOS 27), einem iPad und einer Apple Watch.</li>
+    <li>Manuelle Tests mit VoiceOver und mit einer Tastatur auf einem iPhone (iOS 27), einem iPad und einer Apple Watch. Dazu kamen Sprachsteuerung auf iPhone und iPad, Dynamic Type bis zur größten Stufe auf iPhone und iPad sowie Textgröße, Kontrast, Graustufen und „Bewegung reduzieren“ auf der Apple Watch.</li>
   </ul>
-  <p>Tests mit Sprachsteuerung, mit TalkBack unter Android und mit anderen Browsern oder Hilfstechnologien wurden nicht systematisch durchgeführt. Die Ergebnisse dafür sind deshalb als teilweise oder gar nicht angegeben.</p>
+  <p>Tests mit TalkBack unter Android und mit anderen Browsern oder Hilfstechnologien wurden nicht systematisch durchgeführt. Die Ergebnisse dafür sind deshalb als teilweise oder gar nicht angegeben.</p>
 
   <h2 id="funktionen">3. Bedienungshilfen je Plattform</h2>
   <p>Die Bezeichnungen in der ersten Spalte entsprechen den Accessibility Nutrition Labels von Apple (hier mit den englischen Namen von Apple, in Klammern deutsch). „Web“ ist die Weboberfläche im Browser; sie ist zugleich die gesamte Oberfläche der Apps für iPhone, iPad und Android. „Teilweise“ bedeutet, dass die Funktion für einige Aufgaben oder Bildschirme funktioniert, aber noch nicht für alle gängigen Aufgaben; siehe <a href="#einschraenkungen">Abschnitt 5</a>.</p>
   <div class="table-wrap">
     <table>
-      <caption>Unterstützung von Bedienungshilfen, Stand 3. Dezember 2026</caption>
+      <caption>Unterstützung von Bedienungshilfen, Stand 5. Dezember 2026</caption>
       <thead>
         <tr><th scope="col">Funktion</th><th scope="col">iPhone</th><th scope="col">iPad</th><th scope="col">Apple Watch</th><th scope="col">Web</th><th scope="col">Android</th></tr>
       </thead>
       <tbody>
         <tr><th scope="row">Dark Interface (dunkles Erscheinungsbild)</th><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td></tr>
         <tr><th scope="row">Reduced Motion (Bewegung reduzieren)</th><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td></tr>
-        <tr><th scope="row">Sufficient Contrast (ausreichender Kontrast)</th><td>Teilweise</td><td>Teilweise</td><td>Teilweise</td><td>Teilweise</td><td>Teilweise</td></tr>
-        <tr><th scope="row">Differentiate Without Color Alone (nicht nur durch Farbe unterscheiden)</th><td>Teilweise</td><td>Teilweise</td><td>Teilweise</td><td>Teilweise</td><td>Teilweise</td></tr>
-        <tr><th scope="row">Larger Text (größerer Text)</th><td>Teilweise</td><td>Teilweise</td><td>Teilweise</td><td>Teilweise</td><td>Teilweise</td></tr>
-        <tr><th scope="row">VoiceOver</th><td>Teilweise</td><td>Teilweise</td><td>Teilweise</td><td>Teilweise</td><td>Teilweise</td></tr>
-        <tr><th scope="row">Voice Control (Sprachsteuerung)</th><td>Teilweise</td><td>Teilweise</td><td>Nicht zutreffend (auf der Apple Watch nicht angeboten)</td><td>Teilweise</td><td>Teilweise</td></tr>
+        <tr><th scope="row">Sufficient Contrast (ausreichender Kontrast)</th><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td><td>Teilweise</td></tr>
+        <tr><th scope="row">Differentiate Without Color Alone (nicht nur durch Farbe unterscheiden)</th><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td><td>Teilweise</td></tr>
+        <tr><th scope="row">Larger Text (größerer Text)</th><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td><td>Teilweise</td></tr>
+        <tr><th scope="row">VoiceOver</th><td>Unterstützt</td><td>Unterstützt</td><td>Teilweise</td><td>Unterstützt</td><td>Teilweise</td></tr>
+        <tr><th scope="row">Voice Control (Sprachsteuerung)</th><td>Unterstützt</td><td>Unterstützt</td><td>Nicht zutreffend (auf der Apple Watch nicht angeboten)</td><td>Unterstützt</td><td>Teilweise</td></tr>
         <tr><th scope="row">Captions (Untertitel)</th><td>Nicht zutreffend</td><td>Nicht zutreffend</td><td>Nicht zutreffend</td><td>Nicht zutreffend</td><td>Nicht zutreffend</td></tr>
         <tr><th scope="row">Audio Descriptions (Audiodeskription)</th><td>Nicht zutreffend</td><td>Nicht zutreffend</td><td>Nicht zutreffend</td><td>Nicht zutreffend</td><td>Nicht zutreffend</td></tr>
       </tbody>
@@ -82,8 +82,8 @@
   </div>
   <ul>
     <li><strong>Untertitel und Audiodeskription: nicht zutreffend.</strong> Die App enthält weder Video noch gesprochene Audioinhalte. Das Vorlesen verwendet Ihren eigenen Notiztext, der bereits auf dem Bildschirm steht.</li>
-    <li><strong>Android:</strong> Die Angaben beschreiben die Weboberfläche in der Android-App. Das Android-Widget ist ein einzelnes Bedienelement mit einer gesprochenen Beschreibung und größerer Schrift, sein Nebentext hat ausreichenden Kontrast, und die App folgt Änderungen der System-Schriftgröße. Die Android-App wurde noch nicht mit TalkBack getestet.</li>
-    <li><strong>Apple Watch, Widgets und Live Activity:</strong> Die Apple-Watch-App, ihre Komplikationen, die Widgets für Home- und Sperrbildschirm und die Live Activity benennen ihre Bedienelemente, lesen Zeilen und Fortschritt als ein Element vor, sprechen Dauern als Wörter, lesen dekorative Symbole nicht vor, skalieren ihren Text mit der Systemtextgröße, nutzen gedämpften Text mit ausreichendem Kontrast und sagen einen Phasenwechsel des Timers für VoiceOver an. Die Einträge in der Tabelle bleiben „Teilweise“, weil die Weboberfläche, die den größten Teil der App ausmacht, die Kriterien noch nicht erfüllt.</li>
+    <li><strong>Android:</strong> Die Angaben beschreiben die Weboberfläche in der Android-App. Das Android-Widget ist ein einzelnes Bedienelement mit einer gesprochenen Beschreibung und größerer Schrift, sein Nebentext hat ausreichenden Kontrast, und die App folgt Änderungen der System-Schriftgröße. Die Schriftgröße folgt dem System bis 200 Prozent (auf Android noch nicht auf einem Gerät getestet). Die Android-App wurde noch nicht mit TalkBack getestet.</li>
+    <li><strong>Apple Watch, Widgets und Live Activity:</strong> Die Apple-Watch-App, ihre Komplikationen, die Widgets für Home- und Sperrbildschirm und die Live Activity benennen ihre Bedienelemente, lesen Zeilen und Fortschritt als ein Element vor, sprechen Dauern als Wörter, lesen dekorative Symbole nicht vor, skalieren ihren Text mit der Systemtextgröße, nutzen gedämpften Text mit ausreichendem Kontrast und sagen einen Phasenwechsel des Timers für VoiceOver an. Für VoiceOver steht die Apple Watch auf „Teilweise“: Die Elemente der Watch-App sind beschriftet und die Fokusreihenfolge stimmt, die gesprochene Ausgabe wurde aber noch nicht per Gehör auf der Uhr verifiziert.</li>
     <li><strong>Teilen-Erweiterung auf iOS:</strong> Ist ihr Eingang voll, sagt sie es Ihnen, statt eine falsche Bestätigung zu zeigen.</li>
   </ul>
 
@@ -91,8 +91,8 @@
   <ul>
     <li><strong>Dunkles Erscheinungsbild.</strong> Die Oberfläche folgt dem Erscheinungsbild Ihres Geräts oder Browsers. Sie können es auch unter Einrichtung, Erscheinungsbild wählen.</li>
     <li><strong>Bewegung reduzieren.</strong> Die App folgt der Systemeinstellung (auf Apple-Geräten „Bewegung reduzieren“). Ist sie eingeschaltet, sind Animationen und Übergänge abgeschaltet.</li>
-    <li><strong>Textgröße.</strong> Die Weboberfläche folgt der Schriftgröße Ihres Browsers. Unter Einrichtung, Erscheinungsbild können Sie die Textgröße zusätzlich selbst wählen (System oder S bis XXL, bis zur doppelten Größe); die Wahl gilt für das jeweilige Gerät. Leisten wachsen mit, und längere Texte laufen über zwei Zeilen, statt abgeschnitten zu werden. Zoomen per Fingergeste und Browser-Zoom bleiben möglich. Die App für iPhone und iPad folgt der Systemeinstellung „Größerer Text“ noch nicht; siehe <a href="#einschraenkungen">Abschnitt 5</a>.</li>
-    <li><strong>Tastatur.</strong> Kalendereinheiten, Notizen, Kurse und die übrigen wichtigen Bedienelemente der Weboberfläche lassen sich mit der Tastatur erreichen und bedienen (Tab, Eingabe, Leertaste); einige Details fehlen noch, siehe Abschnitt 5. Strg+K (Cmd+K auf dem Mac) öffnet die Suche. Im Kalender wechseln die Pfeiltasten links und rechts die Woche, und die Taste T springt zu heute; T wirkt nur, solange der Fokus im Kalender liegt. Dialoge halten den Fokus in sich, Escape schließt sie, und der Fokus kehrt dorthin zurück, wo Sie herkamen.</li>
+    <li><strong>Textgröße.</strong> Die Apps für iPhone und iPad (und Android) folgen der Systemtextgröße („Größerer Text“, Dynamic Type), begrenzt auf die doppelte Normalgröße. Sie haben keine eigene Textgrößenauswahl und kein Zoomen per Fingergeste. Die Weboberfläche folgt der Schriftgröße Ihres Browsers und bietet zusätzlich unter Einrichtung, Erscheinungsbild eine eigene Auswahl (System oder S bis XXL, bis zur doppelten Größe); Browser-Zoom und Zoomen per Fingergeste bleiben im Web möglich. Der Inhalt fließt um: Zeilen brechen um, breite Diagramme scrollen in ihrem eigenen Rahmen, der Kalender scrollt, und Dialoge scrollen.</li>
+    <li><strong>Tastatur.</strong> Kalendereinheiten, Notizen, Kurse und die übrigen wichtigen Bedienelemente der Weboberfläche lassen sich mit der Tastatur erreichen und bedienen (Tab, Eingabe, Leertaste). Strg+K (Cmd+K auf dem Mac) öffnet die Suche. Im Kalender wechseln die Pfeiltasten links und rechts die Woche, und die Taste T springt zu heute; T wirkt nur, solange der Fokus im Kalender liegt. Dialoge halten den Fokus in sich, Escape schließt sie, und der Fokus kehrt dorthin zurück, wo Sie herkamen.</li>
     <li><strong>Vorlesen und Diktieren.</strong> Notizen können mit der Sprachausgabe Ihres Browsers oder Geräts vorgelesen werden; eine Stopp-Taste beendet das Vorlesen. Das Diktieren nutzt die Systemdiktierfunktion Ihres Geräts.</li>
     <li><strong>Formulare und Ansagen.</strong> Alle Eingabefelder haben einen Namen, den Screenreader vorlesen und die Sprachsteuerung ansprechen kann; Hinweise und Fehler sind mit dem Feld verknüpft. Fehler- und Erfolgsmeldungen werden angesagt, ebenso Phasenwechsel und die Warnungen 5 und 1 Minute vor dem Ende einer Phase auf der Fokus-Seite, fertige Antworten im Chat und die Zahl der Suchergebnisse. Seiten, die noch laden, melden das einmal.</li>
     <li><strong>Auswahl und Zustände.</strong> Screenreader melden, was ausgewählt, eingeschaltet oder aufgeklappt ist: Ansicht, Filter, Modus, Erscheinungsbild, Sprache, Tabs und Menüs. Tabs lassen sich mit den Pfeiltasten, Pos1 und Ende bedienen. Dekorative Symbole werden nicht vorgelesen. Zustände wie erreichte Ziele, Serientage, Runden, Dringlichkeit und die laufende Einheit sind zusätzlich durch Häkchen, Form oder Text erkennbar und nicht nur durch Farbe.</li>
@@ -104,14 +104,12 @@
   <p>Dies sind die Bereiche, die die Kriterien noch nicht erfüllen. Für jeden ist eine Behebung geplant; Termine nennen wir nicht. Diese Liste wird aktualisiert, sobald eine Behebung veröffentlicht ist.</p>
   <ul>
     <li><strong>Ansagen des Fokus-Timers.</strong> Phasenwechsel und die Warnungen vor dem Ende einer Phase werden nur angesagt, solange die Fokus-Seite geöffnet ist. Auf anderen Seiten erscheint dafür nur die Benachrichtigung.</li>
-    <li><strong>Wochentag-Auswahl.</strong> Ausgewählte Wochentage werden Screenreadern gemeldet, sind optisch aber nur an der Farbe zu erkennen.</li>
-    <li><strong>Textgröße.</strong> Die App für iPhone und iPad folgt der Einstellung „Größerer Text“ von iOS und iPadOS noch nicht.</li>
-    <li><strong>App-Hülle auf iPhone und iPad.</strong> Auf einem iPad mit externer Tastatur können die Pfeiltasten links und rechts im Kalender VoiceOver und die vollständige Tastaturnavigation stören. Die Fehlermeldung, die erscheint, wenn die App nicht starten kann, lässt sich nicht per Tastatur schließen. Die Beschriftung des Serveradress-Felds auf dem Startbildschirm stimmt nicht mit dem sichtbaren Text überein, was die Sprachsteuerung betrifft. Im hellen Erscheinungsbild zeigt die App beim Start kurz einen dunklen Blitz.</li>
-    <li><strong>Kontrast.</strong> Die Farben von Text, Schaltflächen, Links und Fokusanzeigen wurden überarbeitet, damit sie im hellen und im dunklen Erscheinungsbild die Kontrastanforderungen erfüllen. Das ist nicht für jeden Bildschirm geprüft, der ein Konto erfordert, und die oben genannten Einschränkungen (zum Beispiel nur Farbe) bleiben bestehen.</li>
+    <li><strong>Apple Watch.</strong> Die gesprochene VoiceOver-Ausgabe der Watch-App wurde noch nicht per Gehör verifiziert.</li>
+    <li><strong>Android.</strong> Die Android-App wurde noch nicht mit TalkBack und bei der größten Systemschriftgröße getestet.</li>
   </ul>
 
   <h2 id="sprachen">6. Sprachen</h2>
-  <p>Die App und die Weboberfläche gibt es in 26 Sprachen: Bulgarisch, Dänisch, Deutsch, Englisch, Estnisch, Finnisch, Französisch, Griechisch, Irisch, Italienisch, Kroatisch, Lettisch, Litauisch, Maltesisch, Niederländisch, Polnisch, Portugiesisch, Rumänisch, Russisch, Schwedisch, Slowakisch, Slowenisch, Spanisch, Tschechisch, Ukrainisch und Ungarisch. Das umfasst Widgets, die Live Activity, die Apple-Watch-App, die Teilen-Erweiterung und die Android-Benachrichtigung. Siri-Formulierungen folgen der für Siri eingestellten Sprache. Die Sprache der Seite ist so gesetzt, dass Screenreader den Text richtig aussprechen.</p>
+  <p>Die App und die Weboberfläche gibt es in 27 Sprachen: Bulgarisch, Chinesisch (vereinfacht), Dänisch, Deutsch, Englisch, Estnisch, Finnisch, Französisch, Griechisch, Irisch, Italienisch, Kroatisch, Lettisch, Litauisch, Maltesisch, Niederländisch, Polnisch, Portugiesisch, Rumänisch, Russisch, Schwedisch, Slowakisch, Slowenisch, Spanisch, Tschechisch, Ukrainisch und Ungarisch. Das umfasst Widgets, die Live Activity, die Apple-Watch-App, die Teilen-Erweiterung und die Android-Benachrichtigung. Siri-Formulierungen folgen der für Siri eingestellten Sprache. Die Sprache der Seite ist so gesetzt, dass Screenreader den Text richtig aussprechen.</p>
   <p>Diese Erklärung gibt es auf Deutsch und Englisch.</p>
 
   <h2 id="rueckmeldung">7. Rückmeldung und Kontakt</h2>
