@@ -68,7 +68,7 @@
   <ul>
     <li>The title and text of a notification are end-to-end encrypted between your server and your device. The relay, Cloudflare (in front of the relay), Amazon Web Services (where it runs) and Apple cannot read them.</li>
     <li>They do see metadata, for example when a notification is sent, its kind, urgency and size, a key id that stays the same for your device and your server, and an identifier of your server; Cloudflare also sees your server's IP address and, when your device registers, your device's IP address. Updates of the study timer's Live Activity contain only numbers and yes/no values (times, rounds, pause) and are not encrypted.</li>
-    <li>The relay's software keeps no record of your device or your notifications. To protect the relay against abuse, Cloudflare records requests that its rate-limiting rule counts or blocks (IP address, path, user agent) for up to 31 days.</li>
+    <li>The relay's software keeps no record of your device or your notifications. To protect the relay against abuse, Cloudflare records requests that its rate-limiting rule counts or blocks (IP address, path, user agent, country) for up to 31 days.</li>
   </ul>
   <p>The details, including who is responsible and how to stop it, are in <a href="/en/studyatrium/#push-relay">section 3.4a of the privacy policy</a>.</p>
   <p>If the operator of your server has switched the relay off, or runs a version older than the one that brings it, your server cannot send notifications to the App Store version of the app. You then still get:</p>
