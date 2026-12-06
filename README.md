@@ -35,6 +35,7 @@ first and publishes only if it passes, then copies just the public files (pages,
 | `<app>/index.html`, `en/<app>/index.html` | privacy policy of an app (DE, EN) |
 | `studyatrium/support/index.html`, `en/studyatrium/support/index.html` | support page of StudyAtrium (DE, EN): the support URL for App Store Connect |
 | `studyatrium/accessibility/index.html`, `en/studyatrium/accessibility/index.html` | accessibility statement of StudyAtrium (DE, EN): the Accessibility URL for App Store Connect, linked from the app |
+| `studyatrium/terms/index.html`, `en/studyatrium/terms/index.html` | terms of use of the StudyAtrium push relay and the Alexa skill's voice bridge (DE, EN) |
 | `studylife/**/index.html`, `en/studylife/**/index.html` | forwarding pages from the former StudyLife URLs to `/studyatrium/` (meta refresh, canonical link, noindex) |
 | `404.html` | page for unknown addresses (GitHub Pages serves it with HTTP 404) |
 | `robots.txt`, `sitemap.xml` | crawler rules (same AI-training opt-out as lktec.org) and the list of canonical pages |
