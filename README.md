@@ -19,8 +19,9 @@ the server a user connects to is the controller for the account and content data
 stored there and must publish their own privacy policy for it. These texts do
 not replace that policy. MowDeck ships a starting template for operators at
 [`apps/web/static/legal/privacy.md`](https://github.com/lukislp/mowdeck/blob/main/apps/web/static/legal/privacy.md).
-StudyAtrium does not have such a template yet; once it exists in the studylife
-repository, link it from section 5 of both StudyAtrium policies (to do).
+StudyAtrium has one too, in the studylife repository:
+[`docs/operator-privacy-template.md`](https://github.com/lukislp/studylife/blob/main/docs/operator-privacy-template.md).
+Section 5 of both StudyAtrium policies links to it.
 
 ## Structure
 
