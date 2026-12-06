@@ -24,10 +24,10 @@
 </header>
 <main id="inhalt">
   <h1>Barrierefreiheitserklärung für StudyAtrium</h1>
-  <p class="meta">Version 1.13 · Stand: 6. Dezember 2026</p>
+  <p class="meta">Version 1.14 · Stand: 6. Dezember 2026</p>
 
   <div class="card note">
-    <p><strong>Kurz gesagt.</strong> StudyAtrium ist teilweise konform mit WCAG 2.2 Stufe AA. Auf iPhone, iPad, Apple Watch und im Web werden alle aufgeführten Bedienungshilfen unterstützt, auf Android teilweise. Die verbleibende Lücke, die noch nicht vollständig getestete Android-App, steht in <a href="#einschraenkungen">Abschnitt 5</a>. Diese Erklärung wird freiwillig veröffentlicht.</p>
+    <p><strong>Kurz gesagt.</strong> StudyAtrium ist teilweise konform mit WCAG 2.2 Stufe AA. Auf iPhone, iPad, Apple Watch und im Web werden alle aufgeführten Bedienungshilfen unterstützt, auf Android teilweise. Die verbleibenden Lücken auf Android, die größte Systemschrift und die Diagrammdaten mit TalkBack, stehen in <a href="#einschraenkungen">Abschnitt 5</a>. Diese Erklärung wird freiwillig veröffentlicht.</p>
   </div>
 
   <nav class="toc" aria-label="Inhalt">
@@ -57,7 +57,7 @@
     <li>Automatische Prüfungen mit axe-core, die in der laufenden Integration (CI) für die öffentlichen Seiten (Anmeldung und Registrierung) laufen. Seiten, die ein Konto erfordern, decken diese automatischen Prüfungen nicht ab.</li>
     <li>Manuelle Tests mit VoiceOver und mit einer Tastatur auf einem iPhone (iOS 27), einem iPad und einer Apple Watch. Dazu kamen Sprachsteuerung auf iPhone und iPad, Dynamic Type bis zur größten Stufe auf iPhone und iPad sowie Textgröße, Kontrast, Graustufen und „Bewegung reduzieren“ auf der Apple Watch.</li>
   </ul>
-  <p>Tests mit TalkBack unter Android und mit anderen Browsern oder Hilfstechnologien wurden nicht systematisch durchgeführt. Die Ergebnisse dafür sind deshalb als teilweise oder gar nicht angegeben.</p>
+  <p>Die Android-App wurde auf einem Android-Tablet manuell getestet: mit TalkBack, mit Voice Access, bei der größten Systemschrift, im hellen und dunklen Erscheinungsbild und in Graustufen. Tests mit anderen Browsern oder Hilfstechnologien wurden nicht systematisch durchgeführt; die Ergebnisse dafür sind deshalb als teilweise oder gar nicht angegeben.</p>
 
   <h2 id="funktionen">3. Bedienungshilfen je Plattform</h2>
   <p>Die Bezeichnungen in der ersten Spalte entsprechen den Accessibility Nutrition Labels von Apple (hier mit den englischen Namen von Apple, in Klammern deutsch). „Web“ ist die Weboberfläche im Browser; sie ist zugleich die gesamte Oberfläche der Apps für iPhone, iPad und Android. „Teilweise“ bedeutet, dass die Funktion für einige Aufgaben oder Bildschirme funktioniert, aber noch nicht für alle gängigen Aufgaben; siehe <a href="#einschraenkungen">Abschnitt 5</a>.</p>
@@ -82,7 +82,7 @@
   </div>
   <ul>
     <li><strong>Untertitel und Audiodeskription: nicht zutreffend.</strong> Die App enthält weder Video noch gesprochene Audioinhalte. Das Vorlesen verwendet Ihren eigenen Notiztext, der bereits auf dem Bildschirm steht.</li>
-    <li><strong>Android:</strong> Die Angaben beschreiben die Weboberfläche in der Android-App. Der Kontrast wurde auf einem Android-Tablet im hellen und dunklen Erscheinungsbild und in Graustufen geprüft, einschließlich Widget und Timer-Benachrichtigung. Die Sprachsteuerung wurde mit Voice Access (Android) geprüft: Bedienelemente reagieren auf ihren sichtbaren Namen („Tippe auf Kalender“), und alles ist über eingeblendete Nummern erreichbar. Wie in anderen Android-Apps blendet Voice Access dabei Nummern statt Namen ein. Das Android-Widget ist ein einzelnes Bedienelement mit einer gesprochenen Beschreibung und größerer Schrift, sein Nebentext hat ausreichenden Kontrast, und die App folgt Änderungen der System-Schriftgröße. Die Schriftgröße folgt dem System bis 200 Prozent (auf Android noch nicht auf einem Gerät getestet). Die Android-App wurde noch nicht mit TalkBack getestet.</li>
+    <li><strong>Android:</strong> Die Angaben beschreiben die Weboberfläche in der Android-App. Der Kontrast wurde auf einem Android-Tablet im hellen und dunklen Erscheinungsbild und in Graustufen geprüft, einschließlich Widget und Timer-Benachrichtigung. Die Sprachsteuerung wurde mit Voice Access (Android) geprüft: Bedienelemente reagieren auf ihren sichtbaren Namen („Tippe auf Kalender“), und alles ist über eingeblendete Nummern erreichbar. Wie in anderen Android-Apps blendet Voice Access dabei Nummern statt Namen ein. Das Android-Widget ist ein einzelnes Bedienelement mit einer gesprochenen Beschreibung und größerer Schrift, sein Nebentext hat ausreichenden Kontrast, und die App folgt Änderungen der System-Schriftgröße. Mit TalkBack sind Überschriften, Texte, Bedienelemente und die Timer-Benachrichtigung auf einem Android-Tablet bedienbar; die Werte der Diagramme und die größte Systemschrift werden noch korrigiert (siehe Abschnitt 5).</li>
     <li><strong>Apple Watch, Widgets und Live Activity:</strong> Die Apple-Watch-App, ihre Komplikationen, die Widgets für Home- und Sperrbildschirm und die Live Activity benennen ihre Bedienelemente, lesen Zeilen und Fortschritt als ein Element vor, sprechen Dauern als Wörter, lesen dekorative Symbole nicht vor, skalieren ihren Text mit der Systemtextgröße, nutzen gedämpften Text mit ausreichendem Kontrast und sagen einen Phasenwechsel des Timers für VoiceOver an.</li>
     <li><strong>Teilen-Erweiterung auf iOS:</strong> Ist ihr Eingang voll, sagt sie es Ihnen, statt eine falsche Bestätigung zu zeigen.</li>
   </ul>
@@ -103,7 +103,7 @@
   <h2 id="einschraenkungen">5. Bekannte Einschränkungen</h2>
   <p>Dies sind die Bereiche, die die Kriterien noch nicht erfüllen. Für jeden ist eine Behebung geplant; Termine nennen wir nicht. Diese Liste wird aktualisiert, sobald eine Behebung veröffentlicht ist.</p>
   <ul>
-        <li><strong>Android.</strong> Die Android-App wurde noch nicht mit TalkBack und bei der größten Systemschriftgröße getestet.</li>
+        <li><strong>Android.</strong> Bei der größten Systemschrift ragen auf Android einzelne Elemente aus ihrem Platz, etwa die Uhrzeiten im Kalender. TalkBack erreicht die Werte der Diagramme noch nicht. Korrekturen für beides sind in Arbeit und werden mit dem nächsten Update auf einem Gerät geprüft.</li>
   </ul>
 
   <h2 id="sprachen">6. Sprachen</h2>
@@ -127,7 +127,7 @@
 
   <h2 id="technik">9. Technische Grundlage</h2>
   <p>Die Weboberfläche ist mit HTML, ARIA und CSS in einer Blazor-Anwendung gebaut. Auf iPhone, iPad und Android läuft sie in der System-Webansicht der App (auf Apple-Geräten WKWebView). Die Widgets, die Live Activity, die Apple-Watch-App und ihre Komplikationen sind mit SwiftUI gebaut. Die Teilen-Erweiterung und die Siri-Kurzbefehle sind ebenfalls nativ.</p>
-  <p>Manuelle Tests wurden auf einem iPhone (iOS 27), einem iPad und einer Apple Watch mit VoiceOver und einer Tastatur durchgeführt. Die automatischen Prüfungen laufen in einem Chromium-basierten Browser. Andere Kombinationen aus Browser, Betriebssystem und Hilfstechnologie wurden nicht systematisch getestet.</p>
+  <p>Manuelle Tests wurden auf einem iPhone (iOS 27), einem iPad und einer Apple Watch mit VoiceOver und einer Tastatur durchgeführt, und auf einem Android-Tablet mit TalkBack und Voice Access. Die automatischen Prüfungen laufen in einem Chromium-basierten Browser. Andere Kombinationen aus Browser, Betriebssystem und Hilfstechnologie wurden nicht systematisch getestet.</p>
 
   <h2 id="rechtlich">10. Rechtlicher Hinweis</h2>
   <p>Diese Erklärung wird freiwillig veröffentlicht. StudyAtrium wird von einer Privatperson kostenlos und nicht gewerblich herausgegeben. Der Herausgeber hält den European Accessibility Act (Richtlinie (EU) 2019/882) und seine deutsche Umsetzung, das Barrierefreiheitsstärkungsgesetz (BFSG), deshalb auf StudyAtrium für nicht anwendbar. StudyAtrium verfolgt dennoch WCAG 2.2 Stufe AA als Ziel.</p>

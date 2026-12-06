@@ -24,10 +24,10 @@
 </header>
 <main id="content">
   <h1>Accessibility statement for StudyAtrium</h1>
-  <p class="meta">Version 1.13 · Last updated: 6 December 2026</p>
+  <p class="meta">Version 1.14 · Last updated: 6 December 2026</p>
 
   <div class="card note">
-    <p><strong>In short.</strong> StudyAtrium is partially conformant with WCAG 2.2 level AA. On iPhone, iPad, Apple Watch and the web, all listed accessibility features are supported; on Android partly. The remaining gap, the Android app not yet being fully tested, is listed in <a href="#limitations">section 5</a>. This statement is published voluntarily.</p>
+    <p><strong>In short.</strong> StudyAtrium is partially conformant with WCAG 2.2 level AA. On iPhone, iPad, Apple Watch and the web, all listed accessibility features are supported; on Android partly. The remaining gaps on Android, the largest system font size and the chart values with TalkBack, are listed in <a href="#limitations">section 5</a>. This statement is published voluntarily.</p>
   </div>
 
   <nav class="toc" aria-label="Contents">
@@ -57,7 +57,7 @@
     <li>Automated checks with axe-core, which run in continuous integration on the public pages (sign-in and registration). Pages that require an account are not covered by these automated checks.</li>
     <li>Manual testing with VoiceOver and with a keyboard on an iPhone (iOS 27), an iPad and an Apple Watch. This also covered Voice Control on iPhone and iPad, Dynamic Type up to the largest size on iPhone and iPad, and text size, contrast, grayscale and Reduce Motion on Apple Watch.</li>
   </ul>
-  <p>Testing with TalkBack on Android and with other browsers or assistive technologies has not been done systematically. Results for these are therefore marked as partial or not claimed.</p>
+  <p>The Android app was tested manually on an Android tablet: with TalkBack, with Voice Access, at the largest system font size, in the light and dark appearance and in grayscale. Testing with other browsers or assistive technologies has not been done systematically; results for these are therefore marked as partial or not claimed.</p>
 
   <h2 id="features">3. Accessibility features per platform</h2>
   <p>The names in the first column are the names of Apple's Accessibility Nutrition Labels. "Web" is the web interface in a browser. It is also the whole user interface of the apps for iPhone, iPad and Android. "Partial" means that the feature works for some tasks or screens but not yet for all common tasks; see <a href="#limitations">section 5</a>.</p>
@@ -82,7 +82,7 @@
   </div>
   <ul>
     <li><strong>Captions and Audio Descriptions: not applicable.</strong> The app contains no video and no spoken-audio content. Read-aloud uses your own note text, which is already visible on screen.</li>
-    <li><strong>Android:</strong> the entries describe the web interface inside the Android app. Contrast was checked on an Android tablet in the light and dark appearance and in grayscale, including the widget and the timer notification. Voice control was checked with Voice Access (Android): controls respond to their visible name ("Tap Calendar"), and everything can be reached through the numbers it overlays. As in other Android apps, Voice Access overlays numbers rather than names. The home-screen widget is a single control with one spoken description and larger text, its secondary text has sufficient contrast, and the app follows changes of the system font size. The font size follows the system up to 200 percent (not yet tested on an Android device). The Android app has not yet been tested with TalkBack.</li>
+    <li><strong>Android:</strong> the entries describe the web interface inside the Android app. Contrast was checked on an Android tablet in the light and dark appearance and in grayscale, including the widget and the timer notification. Voice control was checked with Voice Access (Android): controls respond to their visible name ("Tap Calendar"), and everything can be reached through the numbers it overlays. As in other Android apps, Voice Access overlays numbers rather than names. The home-screen widget is a single control with one spoken description and larger text, its secondary text has sufficient contrast, and the app follows changes of the system font size. With TalkBack, headings, text, controls and the timer notification can be used on an Android tablet; the chart values and the largest system font size are still being fixed (see section 5).</li>
     <li><strong>Apple Watch, widgets and Live Activity:</strong> the Apple Watch app, its complications, the home and lock screen widgets and the Live Activity name their controls, read rows and progress as one item, speak durations as words, do not read decorative symbols aloud, scale their text with the system text size, use muted text with sufficient contrast and announce a timer phase change to VoiceOver.</li>
     <li><strong>iOS share extension:</strong> when its inbox is full, it tells you instead of showing a false confirmation.</li>
   </ul>
@@ -103,7 +103,7 @@
   <h2 id="limitations">5. Known limitations</h2>
   <p>These are the areas that do not yet meet the criteria. Each of them is planned to be fixed; we do not give dates. This list is updated whenever a fix is published.</p>
   <ul>
-        <li><strong>Android.</strong> The Android app has not yet been tested with TalkBack and at the largest system font size.</li>
+        <li><strong>Android.</strong> At the largest system font size some elements on Android do not fit their space, for example the hours in the calendar. TalkBack does not yet reach the chart values. Fixes for both are in progress and will be checked on a device with the next update.</li>
   </ul>
 
   <h2 id="languages">6. Languages</h2>
@@ -127,7 +127,7 @@
 
   <h2 id="technical">9. Technical basis</h2>
   <p>The web interface is built with HTML, ARIA and CSS in a Blazor application. On iPhone, iPad and Android it runs in the system web view of the app (WKWebView on Apple devices). The widgets, the Live Activity, the Apple Watch app and its complications are built with SwiftUI. The share extension and the Siri shortcuts are native as well.</p>
-  <p>Manual tests were made on an iPhone (iOS 27), an iPad and an Apple Watch with VoiceOver and a keyboard. The automated checks run in a Chromium-based browser. Other combinations of browser, operating system and assistive technology have not been tested systematically.</p>
+  <p>Manual tests were made on an iPhone (iOS 27), an iPad and an Apple Watch with VoiceOver and a keyboard, and on an Android tablet with TalkBack and Voice Access. The automated checks run in a Chromium-based browser. Other combinations of browser, operating system and assistive technology have not been tested systematically.</p>
 
   <h2 id="legal">10. Legal note</h2>
   <p>This statement is published voluntarily. StudyAtrium is published by a private individual, free of charge and not as a business. The publisher therefore considers the European Accessibility Act (Directive (EU) 2019/882) and its German implementation, the Barrierefreiheitsstärkungsgesetz (BFSG), not applicable to StudyAtrium. StudyAtrium still follows WCAG 2.2 level AA as its target.</p>
