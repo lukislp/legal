@@ -24,10 +24,10 @@
 </header>
 <main id="content">
   <h1>Accessibility statement for StudyAtrium</h1>
-  <p class="meta">Version 1.9 · Last updated: 5 December 2026</p>
+  <p class="meta">Version 1.10 · Last updated: 6 December 2026</p>
 
   <div class="card note">
-    <p><strong>In short.</strong> StudyAtrium is partially conformant with WCAG 2.2 level AA. On iPhone, iPad, Apple Watch and the web, all listed accessibility features are supported; on Android partly. The known gaps, including the focus timer announcements and the Android app not yet being tested, are listed in <a href="#limitations">section 5</a>. This statement is published voluntarily.</p>
+    <p><strong>In short.</strong> StudyAtrium is partially conformant with WCAG 2.2 level AA. On iPhone, iPad, Apple Watch and the web, all listed accessibility features are supported; on Android partly. The remaining gap, the Android app not yet being fully tested, is listed in <a href="#limitations">section 5</a>. This statement is published voluntarily.</p>
   </div>
 
   <nav class="toc" aria-label="Contents">
@@ -50,7 +50,7 @@
   <p>This statement covers the StudyAtrium app and web interface as published by the publisher. A StudyAtrium server is run by its own operator (see the <a href="/en/studyatrium/#server">privacy policy, section 5</a>); the operator is responsible for anything they add, change or host themselves.</p>
 
   <h2 id="status">2. Conformance status and method</h2>
-  <p><strong>Status: partially conformant</strong> with WCAG 2.2 level AA, as of 5 December 2026. "Partially conformant" means that some parts of the content do not yet fully meet the standard. They are listed in <a href="#limitations">section 5</a>.</p>
+  <p><strong>Status: partially conformant</strong> with WCAG 2.2 level AA, as of 6 December 2026. "Partially conformant" means that some parts of the content do not yet fully meet the standard. They are listed in <a href="#limitations">section 5</a>.</p>
   <p>The status comes from a self-assessment; no external body has audited StudyAtrium. The methods were:</p>
   <ul>
     <li>A review of the source code of the web interface and of the native parts.</li>
@@ -63,7 +63,7 @@
   <p>The names in the first column are the names of Apple's Accessibility Nutrition Labels. "Web" is the web interface in a browser. It is also the whole user interface of the apps for iPhone, iPad and Android. "Partial" means that the feature works for some tasks or screens but not yet for all common tasks; see <a href="#limitations">section 5</a>.</p>
   <div class="table-wrap">
     <table>
-      <caption>Support for accessibility features, as of 5 December 2026</caption>
+      <caption>Support for accessibility features, as of 6 December 2026</caption>
       <thead>
         <tr><th scope="col">Feature</th><th scope="col">iPhone</th><th scope="col">iPad</th><th scope="col">Apple Watch</th><th scope="col">Web</th><th scope="col">Android</th></tr>
       </thead>
@@ -94,7 +94,7 @@
     <li><strong>Text size.</strong> The iPhone and iPad apps (and the Android app) follow the system text size (Larger Text, Dynamic Type), capped at twice the normal size. They have no text size picker of their own and no pinch zoom. The web interface follows your browser's font size and also offers its own picker in Setup, Appearance (System, or S to XXL, up to twice the size); browser zoom and pinch zoom remain possible on the web. Content reflows: rows wrap, wide charts scroll inside their own frame, the calendar scrolls, and dialogs scroll.</li>
     <li><strong>Keyboard.</strong> Calendar sessions, notes, courses and the other main controls of the web interface can be reached and operated with the keyboard (Tab, Enter, Space). Ctrl+K (Cmd+K on Mac) opens the search. In the calendar, the left and right arrow keys change the week and the T key jumps to today; T works only while the focus is inside the calendar. Dialogs keep the focus inside, Escape closes them and the focus returns to where you came from.</li>
     <li><strong>Read-aloud and dictation.</strong> Notes can be read aloud with the speech output of your browser or device; a stop button ends it. Dictation uses the system keyboard dictation of your device.</li>
-    <li><strong>Forms and announcements.</strong> Every input field has a name that screen readers read and Voice Control can target, and hints and errors are linked to their field. Error and success messages are announced, and so are phase changes and the warnings 5 and 1 minutes before a phase ends on the Focus page, finished answers in the chat and the number of search results. Pages that are still loading say so once.</li>
+    <li><strong>Forms and announcements.</strong> Every input field has a name that screen readers read and Voice Control can target, and hints and errors are linked to their field. Error and success messages are announced, and so are the focus timer's phase changes and the warnings 5 and 1 minutes before a phase ends, on every page of the app, finished answers in the chat and the number of search results. Pages that are still loading say so once.</li>
     <li><strong>Selection and state.</strong> Screen readers report what is selected, on or expanded: view, filter, mode, theme, language, tabs and menus. Tabs work with the arrow keys, Home and End. Decorative symbols are not read aloud. States such as met goals, streak days, rounds, urgency and the running session are also shown by a check mark, shape or text, not by colour only.</li>
     <li><strong>Headings.</strong> Every page has exactly one main heading and every card has its own heading, so you can jump from section to section with a screen reader. After you move to another page, the focus is on its main heading.</li>
     <li><strong>Charts and heatmaps.</strong> Every chart has a spoken summary and a data table for screen readers. Heatmap cells are not keyboard stops; you reach the details of a day or an hour through their own selection fields. Heatmap levels stand out clearly from the background, and multiple data series can also be told apart by patterns. Small controls have a target area of at least 24 by 24 pixels.</li>
@@ -103,7 +103,6 @@
   <h2 id="limitations">5. Known limitations</h2>
   <p>These are the areas that do not yet meet the criteria. Each of them is planned to be fixed; we do not give dates. This list is updated whenever a fix is published.</p>
   <ul>
-    <li><strong>Focus timer announcements.</strong> Phase changes and the warnings before a phase ends are announced only while the Focus page is open. On other pages only the notification appears.</li>
         <li><strong>Android.</strong> The Android app has not yet been tested with TalkBack and at the largest system font size.</li>
   </ul>
 
