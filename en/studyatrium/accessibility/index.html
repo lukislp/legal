@@ -24,10 +24,10 @@
 </header>
 <main id="content">
   <h1>Accessibility statement for StudyAtrium</h1>
-  <p class="meta">Version 1.15 · Last updated: 6 December 2026</p>
+  <p class="meta">Version 1.16 · Last updated: 7 December 2026</p>
 
   <div class="card note">
-    <p><strong>In short.</strong> StudyAtrium is partially conformant with WCAG 2.2 level AA. On iPhone, iPad, Apple Watch and the web, all listed accessibility features are supported; on Android partly. The remaining gap on Android, the chart values with TalkBack, is listed in <a href="#limitations">section 5</a>. This statement is published voluntarily.</p>
+    <p><strong>In short.</strong> StudyAtrium is conformant with WCAG 2.2 level AA. On iPhone, iPad, Apple Watch, the web and Android, all listed accessibility features are supported. This statement is published voluntarily.</p>
   </div>
 
   <nav class="toc" aria-label="Contents">
@@ -50,7 +50,7 @@
   <p>This statement covers the StudyAtrium app and web interface as published by the publisher. A StudyAtrium server is run by its own operator (see the <a href="/en/studyatrium/#server">privacy policy, section 5</a>); the operator is responsible for anything they add, change or host themselves.</p>
 
   <h2 id="status">2. Conformance status and method</h2>
-  <p><strong>Status: partially conformant</strong> with WCAG 2.2 level AA, as of 6 December 2026. "Partially conformant" means that some parts of the content do not yet fully meet the standard. They are listed in <a href="#limitations">section 5</a>.</p>
+  <p><strong>Status: conformant</strong> with WCAG 2.2 level AA, as of 7 December 2026. "Conformant" means that, as far as we have checked, the content fully meets the standard. There are currently no known limitations (<a href="#limitations">section 5</a>).</p>
   <p>The status comes from a self-assessment; no external body has audited StudyAtrium. The methods were:</p>
   <ul>
     <li>A review of the source code of the web interface and of the native parts.</li>
@@ -60,10 +60,10 @@
   <p>The Android app was tested manually on an Android tablet: with TalkBack, with Voice Access, at the largest system font size, in the light and dark appearance and in grayscale. Testing with other browsers or assistive technologies has not been done systematically; results for these are therefore marked as partial or not claimed.</p>
 
   <h2 id="features">3. Accessibility features per platform</h2>
-  <p>The names in the first column are the names of Apple's Accessibility Nutrition Labels. "Web" is the web interface in a browser. It is also the whole user interface of the apps for iPhone, iPad and Android. "Partial" means that the feature works for some tasks or screens but not yet for all common tasks; see <a href="#limitations">section 5</a>.</p>
+  <p>The names in the first column are the names of Apple's Accessibility Nutrition Labels. "Web" is the web interface in a browser. It is also the whole user interface of the apps for iPhone, iPad and Android.</p>
   <div class="table-wrap">
     <table>
-      <caption>Support for accessibility features, as of 6 December 2026</caption>
+      <caption>Support for accessibility features, as of 7 December 2026</caption>
       <thead>
         <tr><th scope="col">Feature</th><th scope="col">iPhone</th><th scope="col">iPad</th><th scope="col">Apple Watch</th><th scope="col">Web</th><th scope="col">Android</th></tr>
       </thead>
@@ -73,7 +73,7 @@
         <tr><th scope="row">Sufficient Contrast</th><td>Supported</td><td>Supported</td><td>Supported</td><td>Supported</td><td>Supported</td></tr>
         <tr><th scope="row">Differentiate Without Color Alone</th><td>Supported</td><td>Supported</td><td>Supported</td><td>Supported</td><td>Supported</td></tr>
         <tr><th scope="row">Larger Text</th><td>Supported</td><td>Supported</td><td>Supported</td><td>Supported</td><td>Supported</td></tr>
-        <tr><th scope="row">VoiceOver</th><td>Supported</td><td>Supported</td><td>Supported</td><td>Supported</td><td>Partial</td></tr>
+        <tr><th scope="row">VoiceOver</th><td>Supported</td><td>Supported</td><td>Supported</td><td>Supported</td><td>Supported</td></tr>
         <tr><th scope="row">Voice Control</th><td>Supported</td><td>Supported</td><td>Not applicable (not offered on Apple Watch)</td><td>Supported</td><td>Supported</td></tr>
         <tr><th scope="row">Captions</th><td>Not applicable</td><td>Not applicable</td><td>Not applicable</td><td>Not applicable</td><td>Not applicable</td></tr>
         <tr><th scope="row">Audio Descriptions</th><td>Not applicable</td><td>Not applicable</td><td>Not applicable</td><td>Not applicable</td><td>Not applicable</td></tr>
@@ -82,7 +82,7 @@
   </div>
   <ul>
     <li><strong>Captions and Audio Descriptions: not applicable.</strong> The app contains no video and no spoken-audio content. Read-aloud uses your own note text, which is already visible on screen.</li>
-    <li><strong>Android:</strong> the entries describe the web interface inside the Android app. Contrast was checked on an Android tablet in the light and dark appearance and in grayscale, including the widget and the timer notification. Voice control was checked with Voice Access (Android): controls respond to their visible name ("Tap Calendar"), and everything can be reached through the numbers it overlays. As in other Android apps, Voice Access overlays numbers rather than names. The home-screen widget is a single control with one spoken description and larger text, its secondary text has sufficient contrast, and the app follows changes of the system font size. With TalkBack, headings, text, controls and the timer notification can be used on an Android tablet; the chart values are still being fixed (see section 5). At the largest system font size, text and layout grow together up to twice the size on an Android tablet; nothing sticks out of its space.</li>
+    <li><strong>Android:</strong> the entries describe the web interface inside the Android app. Contrast was checked on an Android tablet in the light and dark appearance and in grayscale, including the widget and the timer notification. Voice control was checked with Voice Access (Android): controls respond to their visible name ("Tap Calendar"), and everything can be reached through the numbers it overlays. As in other Android apps, Voice Access overlays numbers rather than names. The home-screen widget is a single control with one spoken description and larger text, its secondary text has sufficient contrast, and the app follows changes of the system font size. With TalkBack, headings, text, controls, the timer notification and the chart values (as a data table) can be used on an Android tablet, in the app and in Chrome. At the largest system font size, text and layout grow together up to twice the size on an Android tablet; nothing sticks out of its space.</li>
     <li><strong>Apple Watch, widgets and Live Activity:</strong> the Apple Watch app, its complications, the home and lock screen widgets and the Live Activity name their controls, read rows and progress as one item, speak durations as words, do not read decorative symbols aloud, scale their text with the system text size, use muted text with sufficient contrast and announce a timer phase change to VoiceOver.</li>
     <li><strong>iOS share extension:</strong> when its inbox is full, it tells you instead of showing a false confirmation.</li>
   </ul>
@@ -101,10 +101,7 @@
   </ul>
 
   <h2 id="limitations">5. Known limitations</h2>
-  <p>These are the areas that do not yet meet the criteria. Each of them is planned to be fixed; we do not give dates. This list is updated whenever a fix is published.</p>
-  <ul>
-        <li><strong>Android.</strong> TalkBack does not yet reach the chart values; each chart's name is read. A fix is in progress and will be checked on a device with the next update.</li>
-  </ul>
+  <p>There are currently no known areas that do not meet the criteria. If you still find a barrier, please report it using the options in <a href="#feedback">section 7</a>; this list will then be updated.</p>
 
   <h2 id="languages">6. Languages</h2>
   <p>The app and the web interface are available in 27 languages: Bulgarian, Chinese (Simplified), Croatian, Czech, Danish, Dutch, English, Estonian, Finnish, French, German, Greek, Hungarian, Irish, Italian, Latvian, Lithuanian, Maltese, Polish, Portuguese, Romanian, Russian, Slovak, Slovenian, Spanish, Swedish and Ukrainian. This includes widgets, the Live Activity, the Apple Watch app, the share extension and the Android notification. Siri phrases follow the language that is set for Siri. The language of the page is set so that screen readers pronounce the text correctly.</p>
