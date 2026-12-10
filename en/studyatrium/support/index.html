@@ -56,16 +56,16 @@
   <h2 id="faq">Frequently asked questions</h2>
 
   <h3 id="needs-server">What do I need to use the app?</h3>
-  <p>A StudyAtrium server of your own (or one run by someone who gave you access). There is no central StudyAtrium service and no account with the publisher. On first launch you enter the address of your server and sign in there; the app connects only to that server (and, for notifications, to Apple and, on iPhone and iPad, to the publisher's push relay; see <a href="#push">below</a>). Without a server the app cannot be used. The <a href="https://github.com/lukislp/studyatrium#deployment">setup guide</a> explains how to set one up.</p>
+  <p>A StudyAtrium server of your own (or one run by someone who gave you access). There is no central StudyAtrium service and no account with the publisher. On first launch you enter the address of your server and sign in there; the app connects only to that server (and, for notifications, to Apple and, on iPhone, iPad and supported Macs, to the publisher's push relay; see <a href="#push">below</a>). Without a server the app cannot be used. The <a href="https://github.com/lukislp/studyatrium#deployment">setup guide</a> explains how to set one up.</p>
 
   <h3 id="demo">Can I try it without my own server?</h3>
   <p>Yes: enter <code>studylife-demo.lktec.org</code> as the server address. It is a public, read-only demo with sample data; changes, registration and account deletion are switched off. Details are in <a href="/en/studyatrium/#demo">section 6 of the privacy policy</a>.</p>
 
   <h3 id="data">Where is my data and who can see it?</h3>
-  <p>On your server and, as a cache, on your device. The operator of the server is responsible for it, the publisher of the app receives none of it. Notifications to iPhone and iPad pass through the publisher's push relay with their text encrypted, and the relay stores nothing (see the next question). See the <a href="/en/studyatrium/">privacy policy</a>.</p>
+  <p>On your server and, as a cache, on your device. The operator of the server is responsible for it, the publisher of the app receives none of it. Notifications to iPhone, iPad and supported Macs pass through the publisher's push relay with their text encrypted, and the relay stores nothing (see the next question). See the <a href="/en/studyatrium/">privacy policy</a>.</p>
 
   <h3 id="push">Do I get push notifications with a self-hosted server?</h3>
-  <p>Yes, on iPhone and iPad, through the StudyAtrium push relay. Apple accepts push messages for this app only with a key held by the publisher of StudyAtrium. The publisher therefore runs a push relay as his own service for the app: it holds that key and passes your server's notifications on to Apple. The relay is switched on by default on every current StudyAtrium server.</p>
+  <p>Yes, on iPhone, iPad and on Macs on which Apple's App Attest service works ("supported Macs"), through the StudyAtrium push relay. Apple accepts push messages for this app only with a key held by the publisher of StudyAtrium. The publisher therefore runs a push relay as his own service for the app: it holds that key and passes your server's notifications on to Apple. The relay is switched on by default on every current StudyAtrium server.</p>
   <ul>
     <li>The title and text of a notification are end-to-end encrypted between your server and your device. The relay, Cloudflare (in front of the relay), Amazon Web Services (where it runs) and Apple cannot read them.</li>
     <li>They do see metadata, for example when a notification is sent, its kind, urgency and size, a key id that stays the same for your device and your server, and an identifier of your server; Cloudflare also sees your server's IP address and, when your device registers, your device's IP address. Updates of the study timer's Live Activity contain only numbers and yes/no values (times, rounds, pause) and are not encrypted.</li>
@@ -78,13 +78,13 @@
     <li>Live Activities, widgets, shortcuts and the Apple Watch app, which show the state of the app as of its last contact with your server. The Live Activity of the study timer then updates while the app is open or in the background, but not through a remote push while the app is closed.</li>
     <li>Browser notifications, if you use the web interface of your server in a browser: they go through your browser's own push service and do not need the relay.</li>
   </ul>
-  <p>The apps for Mac, Android and Windows do not use the relay.</p>
+  <p>The apps for Android and Windows, versions of the Mac app that are not from the App Store and Macs that are not supported do not use the relay. On such a Mac the app shows a note that the device cannot register with the relay.</p>
 
   <h3 id="update">Which server version do I need?</h3>
   <p>Keep your server up to date. A newer app can use functions that an old server does not offer yet. The release notes on <a href="https://github.com/lukislp/studyatrium/releases">GitHub</a> list what changed.</p>
 
   <h3 id="signout">What happens to my data on the device when I sign out or delete my account?</h3>
-  <p>The app removes its local copies: caches, widget and Apple Watch data, Spotlight entries, exported files, shared text not yet sent, delivered notifications and, on iPhone and iPad, the key for decrypting notifications and the push relay ticket (your server is asked to delete its copies). Section 3.3 of the <a href="/en/studyatrium/#device">privacy policy</a> lists what is removed. To delete the account itself, use Setup in the app (<a href="/en/studyatrium/#delete-account">section 5.1</a>).</p>
+  <p>The app removes its local copies: caches, widget and Apple Watch data, Spotlight entries, exported files, shared text not yet sent, delivered notifications and, on iPhone, iPad and supported Macs, the key for decrypting notifications and the push relay ticket (your server is asked to delete its copies). Section 3.3 of the <a href="/en/studyatrium/#device">privacy policy</a> lists what is removed. To delete the account itself, use Setup in the app (<a href="/en/studyatrium/#delete-account">section 5.1</a>).</p>
 </main>
 <footer class="site-footer">
   <ul>

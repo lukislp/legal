@@ -25,10 +25,10 @@
 </header>
 <main id="content">
   <h1>Terms of use for the StudyAtrium services</h1>
-  <p class="meta">Version 1.0 · Last updated: 6 December 2026</p>
+  <p class="meta">Version 1.1 · Last updated: 10 December 2026</p>
 
   <div class="card note">
-    <p><strong>Summary.</strong> The publisher runs two free services that connect StudyAtrium to your own server: the push relay for notifications to iPhone and iPad, and the voice bridge for the Alexa skill. There is no entitlement to them always being available. Use them only as intended and not abusively. You, or the operator of your server, are responsible for your server and the data on it. The publisher's liability is limited to the extent permitted by law. German law applies.</p>
+    <p><strong>Summary.</strong> The publisher runs two free services that connect StudyAtrium to your own server: the push relay for notifications to iPhone, iPad and Mac, and the voice bridge for the Alexa skill. There is no entitlement to them always being available. Use them only as intended and not abusively. You, or the operator of your server, are responsible for your server and the data on it. The publisher's liability is limited to the extent permitted by law. German law applies.</p>
   </div>
 
   <nav class="toc" aria-label="Contents">
@@ -60,7 +60,7 @@
 
   <h2 id="services">2. The services</h2>
   <ul>
-    <li><strong>Push relay.</strong> Apple accepts notifications for the App Store version of StudyAtrium only with a key held by the publisher. The relay therefore accepts notifications from StudyAtrium servers and passes them on to Apple so that they reach your iPhone or iPad.</li>
+    <li><strong>Push relay.</strong> Apple accepts notifications for the App Store version of StudyAtrium only with a key held by the publisher. The relay therefore accepts notifications from StudyAtrium servers and passes them on to Apple so that they reach your iPhone, iPad or Mac.</li>
     <li><strong>Voice bridge.</strong> Amazon Alexa sends a skill's requests only to a service run by the skill's publisher. The voice bridge therefore links your Amazon account to your own StudyAtrium server and passes your voice requests on to that server.</li>
   </ul>
   <p>Both services run on Amazon Web Services (AWS Lambda; the relay in the Frankfurt and Ireland regions, the voice bridge in the Ireland region) and are reached through the Cloudflare network. They store no data about you, your device, your notifications or your voice requests; details are in the <a href="/en/studyatrium/">privacy policy</a>.</p>
@@ -72,7 +72,7 @@
   <h2 id="requirements">4. Requirements</h2>
   <ul>
     <li>A StudyAtrium server reachable over HTTPS at a publicly reachable address that allows the service (the operator can switch off the relay and voice assistants), and an account on that server.</li>
-    <li>For the push relay: the StudyAtrium app from the App Store on an iPhone or iPad.</li>
+    <li>For the push relay: the StudyAtrium app from the App Store on an iPhone, an iPad or a Mac on which Apple's App Attest service works.</li>
     <li>For the voice bridge: an Amazon account, the Alexa app and the enabled StudyAtrium Alexa skill in a country and language in which it is offered.</li>
   </ul>
 
