@@ -24,10 +24,10 @@
 </header>
 <main id="inhalt">
   <h1>Barrierefreiheitserklärung für StudyAtrium</h1>
-  <p class="meta">Version 1.17 · Stand: 7. Dezember 2026</p>
+  <p class="meta">Version 1.18 · Stand: 14. Dezember 2026</p>
 
   <div class="card note">
-    <p><strong>Kurz gesagt.</strong> StudyAtrium ist konform mit WCAG 2.2 Stufe AA. Auf iPhone, iPad, Apple Watch, im Web und auf Android werden alle aufgeführten Bedienungshilfen unterstützt. Diese Erklärung wird freiwillig veröffentlicht.</p>
+    <p><strong>Kurz gesagt.</strong> StudyAtrium ist konform mit WCAG 2.2 Stufe AA. Auf iPhone, iPad, Apple Watch, im Web und auf Android werden alle aufgeführten Bedienungshilfen unterstützt. Auf dem Mac gilt das für alle Bedienungshilfen, die der App Store für Mac-Apps kennt; für „Größerer Text“ gibt es dort keine Angabe (siehe <a href="#funktionen">Abschnitt 3</a>). Diese Erklärung wird freiwillig veröffentlicht.</p>
   </div>
 
   <nav class="toc" aria-label="Inhalt">
@@ -46,42 +46,44 @@
   </nav>
 
   <h2 id="anspruch">1. Anspruch und Standard</h2>
-  <p>StudyAtrium soll für möglichst viele Menschen nutzbar sein. Ziel ist die Stufe AA der <a href="https://www.w3.org/TR/WCAG22/">Web Content Accessibility Guidelines (WCAG) 2.2</a> für die Weboberfläche, die zugleich die Oberfläche der Apps für iPhone, iPad und Android ist. Für die nativ gebauten Teile (Widgets, Live Activity, Siri-Kurzbefehle, die Apple-Watch-App und die Teilen-Erweiterung) richten wir uns zusätzlich nach den Kriterien der Accessibility Nutrition Labels von Apple.</p>
+  <p>StudyAtrium soll für möglichst viele Menschen nutzbar sein. Ziel ist die Stufe AA der <a href="https://www.w3.org/TR/WCAG22/">Web Content Accessibility Guidelines (WCAG) 2.2</a> für die Weboberfläche, die zugleich die Oberfläche der Apps für iPhone, iPad, Mac und Android ist. Für die nativ gebauten Teile (Widgets, Live Activity, Siri-Kurzbefehle, die Apple-Watch-App und die Teilen-Erweiterung) richten wir uns zusätzlich nach den Kriterien der Accessibility Nutrition Labels von Apple.</p>
   <p>Diese Erklärung gilt für die StudyAtrium-App und die Weboberfläche in der vom Herausgeber veröffentlichten Form. Einen StudyAtrium-Server betreibt jeweils der Betreiber selbst (siehe <a href="/studyatrium/#server">Datenschutzerklärung, Abschnitt 5</a>); er ist für alles verantwortlich, was er selbst hinzufügt, ändert oder bereitstellt.</p>
 
   <h2 id="status">2. Konformitätsstatus und Methode</h2>
-  <p><strong>Status: konform</strong> mit WCAG 2.2 Stufe AA, Stand 7. Dezember 2026. „Konform“ bedeutet, dass die Inhalte den Standard nach unserer Prüfung vollständig erfüllen. Bekannte Einschränkungen gibt es derzeit keine (<a href="#einschraenkungen">Abschnitt 5</a>).</p>
+  <p><strong>Status: konform</strong> mit WCAG 2.2 Stufe AA, Stand 14. Dezember 2026. „Konform“ bedeutet, dass die Inhalte den Standard nach unserer Prüfung vollständig erfüllen. Bekannte Einschränkungen gibt es derzeit keine (<a href="#einschraenkungen">Abschnitt 5</a>).</p>
   <p>Der Status beruht auf einer Selbstbewertung; keine externe Stelle hat StudyAtrium geprüft. Die Methoden waren:</p>
   <ul>
     <li>Eine Durchsicht des Quellcodes der Weboberfläche und der nativen Teile.</li>
     <li>Automatische Prüfungen mit axe-core, die in der laufenden Integration (CI) für die öffentlichen Seiten (Anmeldung und Registrierung) laufen. Seiten, die ein Konto erfordern, decken diese automatischen Prüfungen nicht ab.</li>
     <li>Manuelle Tests mit VoiceOver und mit einer Tastatur auf einem iPhone (iOS 27), einem iPad und einer Apple Watch. Dazu kamen Sprachsteuerung auf iPhone und iPad, Dynamic Type bis zur größten Stufe auf iPhone und iPad sowie Textgröße, Kontrast, Graustufen und „Bewegung reduzieren“ auf der Apple Watch.</li>
   </ul>
+  <p>Die Mac-App (Version 1.27.1, die Mac-Catalyst-Version der App im Mac App Store) wurde auf einem Mac manuell getestet: mit VoiceOver, Sprachsteuerung, im hellen und dunklen Erscheinungsbild, mit Kontrast- und Farbeinstellungen und mit „Bewegung reduzieren“.</p>
   <p>Die Android-App wurde auf einem Android-Tablet manuell getestet: mit TalkBack, mit Voice Access, bei der größten Systemschrift, im hellen und dunklen Erscheinungsbild und in Graustufen. Tests mit anderen Browsern oder Hilfstechnologien wurden nicht systematisch durchgeführt; die Ergebnisse dafür sind deshalb als teilweise oder gar nicht angegeben.</p>
 
   <h2 id="funktionen">3. Bedienungshilfen je Plattform</h2>
-  <p>Die Bezeichnungen in der ersten Spalte entsprechen den Accessibility Nutrition Labels von Apple (hier mit den englischen Namen von Apple, in Klammern deutsch). „Web“ ist die Weboberfläche im Browser; sie ist zugleich die gesamte Oberfläche der Apps für iPhone, iPad und Android.</p>
+  <p>Die Bezeichnungen in der ersten Spalte entsprechen den Accessibility Nutrition Labels von Apple (hier mit den englischen Namen von Apple, in Klammern deutsch). „Web“ ist die Weboberfläche im Browser; sie ist zugleich die gesamte Oberfläche der Apps für iPhone, iPad, Mac und Android.</p>
   <div class="table-wrap">
     <table>
-      <caption>Unterstützung von Bedienungshilfen, Stand 7. Dezember 2026</caption>
+      <caption>Unterstützung von Bedienungshilfen, Stand 14. Dezember 2026</caption>
       <thead>
-        <tr><th scope="col">Funktion</th><th scope="col">iPhone</th><th scope="col">iPad</th><th scope="col">Apple Watch</th><th scope="col">Web</th><th scope="col">Android</th></tr>
+        <tr><th scope="col">Funktion</th><th scope="col">iPhone</th><th scope="col">iPad</th><th scope="col">Apple Watch</th><th scope="col">Mac</th><th scope="col">Web</th><th scope="col">Android</th></tr>
       </thead>
       <tbody>
-        <tr><th scope="row">Dark Interface (dunkles Erscheinungsbild)</th><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td></tr>
-        <tr><th scope="row">Reduced Motion (Bewegung reduzieren)</th><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td></tr>
-        <tr><th scope="row">Sufficient Contrast (ausreichender Kontrast)</th><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td></tr>
-        <tr><th scope="row">Differentiate Without Color Alone (nicht nur durch Farbe unterscheiden)</th><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td></tr>
-        <tr><th scope="row">Larger Text (größerer Text)</th><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td></tr>
-        <tr><th scope="row">VoiceOver</th><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td></tr>
-        <tr><th scope="row">Voice Control (Sprachsteuerung)</th><td>Unterstützt</td><td>Unterstützt</td><td>Nicht zutreffend (auf der Apple Watch nicht angeboten)</td><td>Unterstützt</td><td>Unterstützt</td></tr>
-        <tr><th scope="row">Captions (Untertitel)</th><td>Nicht zutreffend</td><td>Nicht zutreffend</td><td>Nicht zutreffend</td><td>Nicht zutreffend</td><td>Nicht zutreffend</td></tr>
-        <tr><th scope="row">Audio Descriptions (Audiodeskription)</th><td>Nicht zutreffend</td><td>Nicht zutreffend</td><td>Nicht zutreffend</td><td>Nicht zutreffend</td><td>Nicht zutreffend</td></tr>
+        <tr><th scope="row">Dark Interface (dunkles Erscheinungsbild)</th><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td></tr>
+        <tr><th scope="row">Reduced Motion (Bewegung reduzieren)</th><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td></tr>
+        <tr><th scope="row">Sufficient Contrast (ausreichender Kontrast)</th><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td></tr>
+        <tr><th scope="row">Differentiate Without Color Alone (nicht nur durch Farbe unterscheiden)</th><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td></tr>
+        <tr><th scope="row">Larger Text (größerer Text)</th><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td><td>Nicht zutreffend (für Mac-Apps nicht angeboten, siehe unten)</td><td>Unterstützt</td><td>Unterstützt</td></tr>
+        <tr><th scope="row">VoiceOver</th><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td></tr>
+        <tr><th scope="row">Voice Control (Sprachsteuerung)</th><td>Unterstützt</td><td>Unterstützt</td><td>Nicht zutreffend (auf der Apple Watch nicht angeboten)</td><td>Unterstützt</td><td>Unterstützt</td><td>Unterstützt</td></tr>
+        <tr><th scope="row">Captions (Untertitel)</th><td>Nicht zutreffend</td><td>Nicht zutreffend</td><td>Nicht zutreffend</td><td>Nicht zutreffend</td><td>Nicht zutreffend</td><td>Nicht zutreffend</td></tr>
+        <tr><th scope="row">Audio Descriptions (Audiodeskription)</th><td>Nicht zutreffend</td><td>Nicht zutreffend</td><td>Nicht zutreffend</td><td>Nicht zutreffend</td><td>Nicht zutreffend</td><td>Nicht zutreffend</td></tr>
       </tbody>
     </table>
   </div>
   <ul>
     <li><strong>Untertitel und Audiodeskription: nicht zutreffend.</strong> Die App enthält weder Video noch gesprochene Audioinhalte. Das Vorlesen verwendet Ihren eigenen Notiztext, der bereits auf dem Bildschirm steht.</li>
+    <li><strong>Mac:</strong> Die Angaben beschreiben die Mac-Version der App (Mac Catalyst), die im Mac App Store unter demselben Eintrag wie die iPhone- und iPad-App erscheint. Sie wurde auf einem Mac mit VoiceOver und Sprachsteuerung geprüft und unterstützt das dunkle Erscheinungsbild, ausreichenden Kontrast, „Bewegung reduzieren“ und „Nicht nur durch Farbe unterscheiden“; das sind zugleich ihre Bedienungshilfen-Angaben im App Store. <strong>Größerer Text</strong> wird für die Mac-App nicht angegeben: Der App Store kennt dafür auf dem Mac kein Label, macOS hat keine systemweite dynamische Textgröße, und die Mac-App hat keine eigene Textgrößenauswahl. Die Zoomfunktion von macOS (Systemeinstellungen, Bedienungshilfen, Zoom) vergrößert den Bildschirm. Untertitel und Audiodeskription sind wie auf den anderen Plattformen nicht zutreffend.</li>
     <li><strong>Android:</strong> Die Angaben beschreiben die Weboberfläche in der Android-App. Der Kontrast wurde auf einem Android-Tablet im hellen und dunklen Erscheinungsbild und in Graustufen geprüft, einschließlich Widgets und Timer-Benachrichtigung. Die Sprachsteuerung wurde mit Voice Access (Android) geprüft: Bedienelemente reagieren auf ihren sichtbaren Namen („Tippe auf Kalender“), und alles ist über eingeblendete Nummern erreichbar. Wie in anderen Android-Apps blendet Voice Access dabei Nummern statt Namen ein. Es gibt dieselben Widgets wie auf iPhone und iPad (Lernfortschritt und Kursfortschritt, je in zwei Größen). Jedes Widget ist ein einzelnes Bedienelement mit einer gesprochenen Beschreibung, seine Schrift wächst mit der Widgetgröße, sein Nebentext hat ausreichenden Kontrast, und die App folgt Änderungen der System-Schriftgröße. Mit TalkBack sind Überschriften, Texte, Bedienelemente, die Timer-Benachrichtigung und die Werte der Diagramme (als Datentabelle) auf einem Android-Tablet bedienbar, in der App und in Chrome. Bei der größten Systemschrift wachsen Text und Layout auf einem Android-Tablet gemeinsam bis zur doppelten Größe; nichts ragt aus seinem Platz.</li>
     <li><strong>Apple Watch, Widgets und Live Activity:</strong> Die Apple-Watch-App, ihre Komplikationen, die Widgets für Home- und Sperrbildschirm und die Live Activity benennen ihre Bedienelemente, lesen Zeilen und Fortschritt als ein Element vor, sprechen Dauern als Wörter, lesen dekorative Symbole nicht vor, skalieren ihren Text mit der Systemtextgröße, nutzen gedämpften Text mit ausreichendem Kontrast und sagen einen Phasenwechsel des Timers für VoiceOver an.</li>
     <li><strong>Teilen-Erweiterung auf iOS:</strong> Ist ihr Eingang voll, sagt sie es Ihnen, statt eine falsche Bestätigung zu zeigen.</li>
@@ -92,6 +94,8 @@
     <li><strong>Dunkles Erscheinungsbild.</strong> Die Oberfläche folgt dem Erscheinungsbild Ihres Geräts oder Browsers. Sie können es auch unter Einrichtung, Erscheinungsbild wählen.</li>
     <li><strong>Bewegung reduzieren.</strong> Die App folgt der Systemeinstellung (auf Apple-Geräten „Bewegung reduzieren“). Ist sie eingeschaltet, sind Animationen und Übergänge abgeschaltet.</li>
     <li><strong>Textgröße.</strong> Die Apps für iPhone und iPad (und Android) folgen der Systemtextgröße („Größerer Text“, Dynamic Type), begrenzt auf die doppelte Normalgröße. Sie haben keine eigene Textgrößenauswahl und kein Zoomen per Fingergeste. Die Weboberfläche folgt der Schriftgröße Ihres Browsers und bietet zusätzlich unter Einrichtung, Erscheinungsbild eine eigene Auswahl (System oder S bis XXL, bis zur doppelten Größe); Browser-Zoom und Zoomen per Fingergeste bleiben im Web möglich. Der Inhalt fließt um: Zeilen brechen um, breite Diagramme scrollen in ihrem eigenen Rahmen, der Kalender scrollt, und Dialoge scrollen.</li>
+    <li><strong>VoiceOver auf dem Mac.</strong> Der Inhalt der Mac-App kommt als verschachtelte Gruppen an. Am reibungslosesten arbeitet VoiceOver, wenn Sie im VoiceOver-Dienstprogramm unter Navigation das Gruppierungsverhalten auf „Gruppen ignorieren“ stellen. Mit der Standardeinstellung betreten Sie jeden Bereich mit VO+Umschalt+Pfeil nach unten.</li>
+    <li><strong>Textgröße auf dem Mac.</strong> Die Mac-App folgt keiner Systemtextgröße und hat keine eigene Textgrößenauswahl. Um den Bildschirm zu vergrößern, nutzen Sie die Zoomfunktion von macOS (Systemeinstellungen, Bedienungshilfen, Zoom).</li>
     <li><strong>Tastatur.</strong> Kalendereinheiten, Notizen, Kurse und die übrigen wichtigen Bedienelemente der Weboberfläche lassen sich mit der Tastatur erreichen und bedienen (Tab, Eingabe, Leertaste). Strg+K (Cmd+K auf dem Mac) öffnet die Suche. Im Kalender wechseln die Pfeiltasten links und rechts die Woche, und die Taste T springt zu heute; T wirkt nur, solange der Fokus im Kalender liegt. Dialoge halten den Fokus in sich, Escape schließt sie, und der Fokus kehrt dorthin zurück, wo Sie herkamen.</li>
     <li><strong>Vorlesen und Diktieren.</strong> Notizen können mit der Sprachausgabe Ihres Browsers oder Geräts vorgelesen werden; eine Stopp-Taste beendet das Vorlesen. Das Diktieren nutzt die Systemdiktierfunktion Ihres Geräts.</li>
     <li><strong>Formulare und Ansagen.</strong> Alle Eingabefelder haben einen Namen, den Screenreader vorlesen und die Sprachsteuerung ansprechen kann; Hinweise und Fehler sind mit dem Feld verknüpft. Fehler- und Erfolgsmeldungen werden angesagt, ebenso die Phasenwechsel des Fokus-Timers und die Warnungen 5 und 1 Minute vor dem Ende einer Phase, auf jeder Seite der App, fertige Antworten im Chat und die Zahl der Suchergebnisse. Seiten, die noch laden, melden das einmal.</li>
@@ -123,8 +127,8 @@
   </ul>
 
   <h2 id="technik">9. Technische Grundlage</h2>
-  <p>Die Weboberfläche ist mit HTML, ARIA und CSS in einer Blazor-Anwendung gebaut. Auf iPhone, iPad und Android läuft sie in der System-Webansicht der App (auf Apple-Geräten WKWebView). Die Widgets, die Live Activity, die Apple-Watch-App und ihre Komplikationen sind mit SwiftUI gebaut. Die Teilen-Erweiterung und die Siri-Kurzbefehle sind ebenfalls nativ.</p>
-  <p>Manuelle Tests wurden auf einem iPhone (iOS 27), einem iPad und einer Apple Watch mit VoiceOver und einer Tastatur durchgeführt, und auf einem Android-Tablet mit TalkBack und Voice Access. Die automatischen Prüfungen laufen in einem Chromium-basierten Browser. Andere Kombinationen aus Browser, Betriebssystem und Hilfstechnologie wurden nicht systematisch getestet.</p>
+  <p>Die Weboberfläche ist mit HTML, ARIA und CSS in einer Blazor-Anwendung gebaut. Auf iPhone, iPad, Mac und Android läuft sie in der System-Webansicht der App (auf Apple-Geräten WKWebView). Die Widgets, die Live Activity, die Apple-Watch-App und ihre Komplikationen sind mit SwiftUI gebaut. Die Teilen-Erweiterung und die Siri-Kurzbefehle sind ebenfalls nativ.</p>
+  <p>Manuelle Tests wurden auf einem iPhone (iOS 27), einem iPad und einer Apple Watch mit VoiceOver und einer Tastatur durchgeführt, auf einem Mac mit VoiceOver und Sprachsteuerung, und auf einem Android-Tablet mit TalkBack und Voice Access. Die automatischen Prüfungen laufen in einem Chromium-basierten Browser. Andere Kombinationen aus Browser, Betriebssystem und Hilfstechnologie wurden nicht systematisch getestet.</p>
 
   <h2 id="rechtlich">10. Rechtlicher Hinweis</h2>
   <p>Diese Erklärung wird freiwillig veröffentlicht. StudyAtrium wird von einer Privatperson kostenlos und nicht gewerblich herausgegeben. Der Herausgeber hält den European Accessibility Act (Richtlinie (EU) 2019/882) und seine deutsche Umsetzung, das Barrierefreiheitsstärkungsgesetz (BFSG), deshalb auf StudyAtrium für nicht anwendbar. StudyAtrium verfolgt dennoch WCAG 2.2 Stufe AA als Ziel.</p>
